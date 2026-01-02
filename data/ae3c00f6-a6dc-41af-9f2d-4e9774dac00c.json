@@ -1,0 +1,343 @@
+{
+  "session_id": "ae3c00f6-a6dc-41af-9f2d-4e9774dac00c",
+  "captured_at": "2025-10-30T21:35:31.597Z",
+  "low_threshold_percent": 10,
+  "items": [
+    {
+      "product_key": "Kirkland Chewy Protein Bars 10 count",
+      "brand": "Kirkland",
+      "product_name": "Chewy Protein Bars",
+      "variant": null,
+      "size_amount": 10,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "snack",
+      "estimated_remaining_amount": 10,
+      "estimated_remaining_unit": "count",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 1,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 10,
+          "bbox": [
+            104,
+            874,
+            206,
+            960
+          ],
+          "ocrText": "KIRKLAND\nCHEWY\nPROTEIN\nBARS\nGLUTEN-FREE\n10g"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Kirkland Pistachios 1.5lb",
+      "brand": "Kirkland",
+      "product_name": "Pistachios",
+      "variant": null,
+      "size_amount": 680,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 680,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 1,
+          "bbox": [
+            227,
+            208,
+            350,
+            327
+          ],
+          "ocrText": "KIRKLAND\nITEM 1928\nNet Wt 1.5 lb (680g)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Nature Valley Fruit & Nut Trail Mix 48 count",
+      "brand": "Nature Valley",
+      "product_name": "Fruit & Nut Trail Mix",
+      "variant": null,
+      "size_amount": 48,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "snack",
+      "estimated_remaining_amount": 48,
+      "estimated_remaining_unit": "count",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 10,
+          "bbox": [
+            241,
+            235,
+            414,
+            338
+          ],
+          "ocrText": "WITH REAL FRUIT\nNATURE VALLEY\nFRUIT\n& NUT\nCHEWY GRANOLA BARS\nTrail Mix\n48"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Unbranded Almonds 1.5kg",
+      "brand": null,
+      "product_name": "Almonds",
+      "variant": null,
+      "size_amount": 1500,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 1500,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.95,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 4,
+          "bbox": [
+            688,
+            760,
+            839,
+            957
+          ],
+          "ocrText": "2kg"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Unbranded Cashews 1.5lb",
+      "brand": null,
+      "product_name": "Cashews",
+      "variant": null,
+      "size_amount": 680,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 680,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.8,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            71,
+            72,
+            225,
+            210
+          ],
+          "ocrText": "CASHEWS"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Unbranded Lentils 1.5kg",
+      "brand": null,
+      "product_name": "Lentils",
+      "variant": null,
+      "size_amount": 1500,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": 1500,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 7,
+          "bbox": [
+            723,
+            648,
+            842,
+            781
+          ],
+          "ocrText": "5 lb (2268g)\nNET WEIGHT\nLentils"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Unbranded Millet 1kg",
+      "brand": null,
+      "product_name": "Millet",
+      "variant": null,
+      "size_amount": 1000,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": 1000,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.95,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 3,
+          "bbox": [
+            241,
+            61,
+            377,
+            161
+          ],
+          "ocrText": "Millet"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Unbranded Oatmeal 1.5kg",
+      "brand": null,
+      "product_name": "Oatmeal",
+      "variant": null,
+      "size_amount": 1500,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": 1500,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 3,
+          "bbox": [
+            725,
+            614,
+            848,
+            736
+          ],
+          "ocrText": "Oats"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Unbranded Peanuts 1kg",
+      "brand": null,
+      "product_name": "Peanuts",
+      "variant": null,
+      "size_amount": 1000,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 1000,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.95,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 4,
+          "bbox": [
+            826,
+            791,
+            957,
+            910
+          ],
+          "ocrText": "Peanuts"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Unbranded Rice 4kg",
+      "brand": null,
+      "product_name": "Rice",
+      "variant": null,
+      "size_amount": 4000,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": 4000,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 8,
+          "bbox": [
+            756,
+            792,
+            957,
+            947
+          ],
+          "ocrText": "4kg"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Unbranded Sugar 1.5kg",
+      "brand": null,
+      "product_name": "Sugar",
+      "variant": null,
+      "size_amount": 1500,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "baking",
+      "estimated_remaining_amount": 1500,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 3,
+          "bbox": [
+            595,
+            610,
+            719,
+            736
+          ],
+          "ocrText": "Sugar"
+        }
+      ],
+      "notes": null
+    }
+  ],
+  "warnings": [
+    "Item 2: Category 'Nuts' is not supported; using 'other'.",
+    "Item 4: Category 'Nuts' is not supported; using 'other'.",
+    "Item 5: Category 'Nuts' is not supported; using 'other'.",
+    "Item 9: Category 'Nuts' is not supported; using 'other'."
+  ]
+}

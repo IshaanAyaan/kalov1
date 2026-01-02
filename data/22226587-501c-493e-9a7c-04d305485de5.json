@@ -1,0 +1,36 @@
+{
+  "session_id": "22226587-501c-493e-9a7c-04d305485de5",
+  "captured_at": "2025-10-29T05:39:45.558Z",
+  "low_threshold_percent": 0.25,
+  "items": [
+    {
+      "product_key": "sample-item-1",
+      "brand": null,
+      "product_name": "Captured item 1",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.5,
+      "present_confidence": 0.4,
+      "identity_confidence": 0.35,
+      "volume_confidence": 0.3,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": null,
+          "ocrText": null
+        }
+      ],
+      "notes": "Generated locally because AI processing was unavailable."
+    }
+  ],
+  "warnings": [
+    "Fallback snapshot generated locally.",
+    "Gemini request failed: Tried models gemini-2.5-flash-lite: [\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"string\",\n    \"received\": \"object\",\n    \"path\": [\n      \"warnings\",\n      0\n    ],\n    \"message\": \"Expected string, received object\"\n  }\n]"
+  ]
+}

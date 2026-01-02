@@ -1,0 +1,36 @@
+{
+  "session_id": "73338408-0548-4b96-9462-350ab18df393",
+  "captured_at": "2025-10-29T05:34:59.683Z",
+  "low_threshold_percent": 0.25,
+  "items": [
+    {
+      "product_key": "sample-item-1",
+      "brand": null,
+      "product_name": "Captured item 1",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.5,
+      "present_confidence": 0.4,
+      "identity_confidence": 0.35,
+      "volume_confidence": 0.3,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": null,
+          "ocrText": null
+        }
+      ],
+      "notes": "Generated locally because AI processing was unavailable."
+    }
+  ],
+  "warnings": [
+    "Fallback snapshot generated locally.",
+    "Gemini request failed: Tried models gemini-1.5-flash-latest: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent: [404 Not Found] models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.; gemini-1.5-flash-001: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-001:generateContent: [404 Not Found] models/gemini-1.5-flash-001 is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.; gemini-pro-vision: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-pro-vision:generateContent: [404 Not Found] models/gemini-pro-vision is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.; gemini-2.5-pro-preview-03-25: [\n  {\n    \"received\": \"Beverages\",\n    \"code\": \"invalid_enum_value\",\n    \"options\": [\n      \"pantry\",\n      \"spice\",\n      \"condiment\",\n      \"snack\",\n      \"canned\",\n      \"baking\",\n      \"beverage\",\n      \"other\"\n    ],\n    \"path\": [\n      \"items\",\n      0,\n      \"category\"\n    ],\n    \"message\": \"Invalid enum value. Expected 'pantry' | 'spice' | 'condiment' | 'snack' | 'canned' | 'baking' | 'beverage' | 'other', received 'Beverages'\"\n  },\n  {\n    \"received\": \"Canned Goods\",\n    \"code\": \"invalid_enum_value\",\n    \"options\": [\n      \"pantry\",\n      \"spice\",\n      \"condiment\",\n      \"snack\",\n      \"canned\",\n      \"baking\",\n      \"beverage\",\n      \"other\"\n    ],\n    \"path\": [\n      \"items\",\n      1,\n      \"category\"\n    ],\n    \"message\": \"Invalid enum value. Expected 'pantry' | 'spice' | 'condiment' | 'snack' | 'canned' | 'baking' | 'beverage' | 'other', received 'Canned Goods'\"\n  },\n  {\n    \"received\": \"Canned Goods\",\n    \"code\": \"invalid_enum_value\",\n    \"options\": [\n      \"pantry\",\n      \"spice\",\n      \"condiment\",\n      \"snack\",\n      \"canned\",\n      \"baking\",\n      \"beverage\",\n      \"other\"\n    ],\n    \"path\": [\n      \"items\",\n      2,\n      \"category\"\n    ],\n    \"message\": \"Invalid enum value. Expected 'pantry' | 'spice' | 'condiment' | 'snack' | 'canned' | 'baking' | 'beverage' | 'other', received 'Canned Goods'\"\n  },\n  {\n    \"received\": \"Breakfast & Cereal\",\n    \"code\": \"invalid_enum_value\",\n    \"options\": [\n      \"pantry\",\n      \"spice\",\n      \"condiment\",\n      \"snack\",\n      \"canned\",\n      \"baking\",\n      \"beverage\",\n      \"other\"\n    ],\n    \"path\": [\n      \"items\",\n      3,\n      \"category\"\n    ],\n    \"message\": \"Invalid enum value. Expected 'pantry' | 'spice' | 'condiment' | 'snack' | 'canned' | 'baking' | 'beverage' | 'other', received 'Breakfast & Cereal'\"\n  },\n  {\n    \"received\": \"Snacks\",\n    \"code\": \"invalid_enum_value\",\n    \"options\": [\n      \"pantry\",\n      \"spice\",\n      \"condiment\",\n      \"snack\",\n      \"canned\",\n      \"baking\",\n      \"beverage\",\n      \"other\"\n    ],\n    \"path\": [\n      \"items\",\n      4,\n      \"category\"\n    ],\n    \"message\": \"Invalid enum value. Expected 'pantry' | 'spice' | 'condiment' | 'snack' | 'canned' | 'baking' | 'beverage' | 'other', received 'Snacks'\"\n  },\n  {\n    \"received\": \"Beverages\",\n    \"code\": \"invalid_enum_value\",\n    \"options\": [\n      \"pantry\",\n      \"spice\",\n      \"condiment\",\n      \"snack\",\n      \"canned\",\n      \"baking\",\n      \"beverage\",\n      \"other\"\n    ],\n    \"path\": [\n      \"items\",\n      5,\n      \"category\"\n    ],\n    \"message\": \"Invalid enum value. Expected 'pantry' | 'spice' | 'condiment' | 'snack' | 'canned' | 'baking' | 'beverage' | 'other', received 'Beverages'\"\n  },\n  {\n    \"received\": \"Pasta & Grains\",\n    \"code\": \"invalid_enum_value\",\n    \"options\": [\n      \"pantry\",\n      \"spice\",\n      \"condiment\",\n      \"snack\",\n      \"canned\",\n      \"baking\",\n      \"beverage\",\n      \"other\"\n    ],\n    \"path\": [\n      \"items\",\n      6,\n      \"category\"\n    ],\n    \"message\": \"Invalid enum value. Expected 'pantry' | 'spice' | 'condiment' | 'snack' | 'canned' | 'baking' | 'beverage' | 'other', received 'Pasta & Grains'\"\n  },\n  {\n    \"received\": \"Breakfast & Cereal\",\n    \"code\": \"invalid_enum_value\",\n    \"options\": [\n      \"pantry\",\n      \"spice\",\n      \"condiment\",\n      \"snack\",\n      \"canned\",\n      \"baking\",\n      \"beverage\",\n      \"other\"\n    ],\n    \"path\": [\n      \"items\",\n      7,\n      \"category\"\n    ],\n    \"message\": \"Invalid enum value. Expected 'pantry' | 'spice' | 'condiment' | 'snack' | 'canned' | 'baking' | 'beverage' | 'other', received 'Breakfast & Cereal'\"\n  },\n  {\n    \"received\": \"Beverages\",\n    \"code\": \"invalid_enum_value\",\n    \"options\": [\n      \"pantry\",\n      \"spice\",\n      \"condiment\",\n      \"snack\",\n      \"canned\",\n      \"baking\",\n      \"beverage\",\n      \"other\"\n    ],\n    \"path\": [\n      \"items\",\n      8,\n      \"category\"\n    ],\n    \"message\": \"Invalid enum value. Expected 'pantry' | 'spice' | 'condiment' | 'snack' | 'canned' | 'baking' | 'beverage' | 'other', received 'Beverages'\"\n  }\n]"
+  ]
+}

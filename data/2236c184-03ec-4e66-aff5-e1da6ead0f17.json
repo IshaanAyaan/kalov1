@@ -1,0 +1,576 @@
+{
+  "session_id": "2236c184-03ec-4e66-aff5-e1da6ead0f17",
+  "captured_at": "2025-10-30T22:00:39.160Z",
+  "low_threshold_percent": 0.1,
+  "items": [
+    {
+      "product_key": "Khong Guan Malkist Crackers null null",
+      "brand": "Khong Guan",
+      "product_name": "Malkist Crackers",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "snack",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.5,
+      "present_confidence": 0.95,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.6,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            243,
+            850,
+            718,
+            1000
+          ],
+          "ocrText": "Khong Guan\nMalkist"
+        }
+      ],
+      "notes": "Partially obscured blue box, appears to be about half full."
+    },
+    {
+      "product_key": "Kirkland Chewy Protein Bars null count",
+      "brand": "Kirkland",
+      "product_name": "Chewy Protein Bars",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "snack",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": "count",
+      "estimated_remaining_percent": 0.3,
+      "present_confidence": 1,
+      "identity_confidence": 0.98,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            0,
+            830,
+            355,
+            1000
+          ],
+          "ocrText": "KIRKLAND CHEWY PROTEIN BARS"
+        }
+      ],
+      "notes": "Open red box, appears to be less than half full."
+    },
+    {
+      "product_key": "Kirkland Pistachios 1130 g",
+      "brand": "Kirkland",
+      "product_name": "Pistachios",
+      "variant": null,
+      "size_amount": 1130,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 565,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.5,
+      "present_confidence": 1,
+      "identity_confidence": 0.95,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            90,
+            90,
+            238,
+            243
+          ],
+          "ocrText": "KIRKLAND"
+        }
+      ],
+      "notes": "Original packaging, approximately half full."
+    },
+    {
+      "product_key": "Nature Valley Chewy Granola Bars 48 count",
+      "brand": "Nature Valley",
+      "product_name": "Chewy Granola Bars",
+      "variant": "Fruit & Nut Trail Mix",
+      "size_amount": 48,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "snack",
+      "estimated_remaining_amount": 38,
+      "estimated_remaining_unit": "count",
+      "estimated_remaining_percent": 0.8,
+      "present_confidence": 1,
+      "identity_confidence": 0.98,
+      "volume_confidence": 0.7,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            475,
+            820,
+            830,
+            1000
+          ],
+          "ocrText": "NATURE VALLEY FRUIT & NUT CHEWY GRANOLA BARS Trail Mix 48 BARS"
+        }
+      ],
+      "notes": "Box appears to be mostly full."
+    },
+    {
+      "product_key": "null Almonds null null",
+      "brand": null,
+      "product_name": "Almonds",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 1350,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 1,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            773,
+            41,
+            905,
+            464
+          ],
+          "ocrText": null
+        }
+      ],
+      "notes": "Stored in a tall, clear, airtight container. Almost full."
+    },
+    {
+      "product_key": "null Brown Lentils null null",
+      "brand": null,
+      "product_name": "Brown Lentils",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 200,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.4,
+      "present_confidence": 1,
+      "identity_confidence": 0.85,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            257,
+            242,
+            335,
+            405
+          ],
+          "ocrText": null
+        }
+      ],
+      "notes": "Stored in a small, clear, airtight container."
+    },
+    {
+      "product_key": "null Cashews null null",
+      "brand": null,
+      "product_name": "Cashews",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 200,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.2,
+      "present_confidence": 1,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            18,
+            93,
+            237,
+            242
+          ],
+          "ocrText": null
+        }
+      ],
+      "notes": "Stored in a clear jar with a red lid."
+    },
+    {
+      "product_key": "null Couscous null null",
+      "brand": null,
+      "product_name": "Couscous",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": 750,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.5,
+      "present_confidence": 1,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            649,
+            137,
+            778,
+            464
+          ],
+          "ocrText": null
+        }
+      ],
+      "notes": "Yellow grain, looks like couscous or bulgur wheat. Stored in a clear, airtight container."
+    },
+    {
+      "product_key": "null Flattened Rice null null",
+      "brand": null,
+      "product_name": "Flattened Rice",
+      "variant": "Poha",
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": 400,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.8,
+      "present_confidence": 1,
+      "identity_confidence": 0.85,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            111,
+            520,
+            470,
+            810
+          ],
+          "ocrText": "Acacia"
+        }
+      ],
+      "notes": "Stored in a decorative container with a pink lid. There may be other containers of this as well."
+    },
+    {
+      "product_key": "null Flour or Sugar null null",
+      "brand": null,
+      "product_name": "Flour or Sugar",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "baking",
+      "estimated_remaining_amount": 750,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.5,
+      "present_confidence": 1,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            515,
+            138,
+            650,
+            464
+          ],
+          "ocrText": null
+        }
+      ],
+      "notes": "White powder in a clear, airtight container."
+    },
+    {
+      "product_key": "null Green Mung Beans null null",
+      "brand": null,
+      "product_name": "Green Mung Beans",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 1400,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.7,
+      "present_confidence": 1,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            682,
+            465,
+            882,
+            778
+          ],
+          "ocrText": null
+        }
+      ],
+      "notes": "Stored in a decorative container with a brown lid."
+    },
+    {
+      "product_key": "null Mixed Lentils null null",
+      "brand": null,
+      "product_name": "Mixed Lentils",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 1000,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.5,
+      "present_confidence": 1,
+      "identity_confidence": 0.75,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            280,
+            508,
+            513,
+            800
+          ],
+          "ocrText": null
+        }
+      ],
+      "notes": "Dark beans or lentils in a decorative container with a brown lid."
+    },
+    {
+      "product_key": "null Peanuts null null",
+      "brand": null,
+      "product_name": "Peanuts",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 450,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.3,
+      "present_confidence": 1,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            897,
+            41,
+            1000,
+            464
+          ],
+          "ocrText": null
+        }
+      ],
+      "notes": "Stored in a tall, clear, airtight container."
+    },
+    {
+      "product_key": "null Sago Pearls null null",
+      "brand": null,
+      "product_name": "Sago Pearls",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "baking",
+      "estimated_remaining_amount": 350,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.7,
+      "present_confidence": 1,
+      "identity_confidence": 0.85,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            425,
+            242,
+            515,
+            405
+          ],
+          "ocrText": null
+        }
+      ],
+      "notes": "White spherical pearls (sabudana/tapioca) in a small, clear, airtight container."
+    },
+    {
+      "product_key": "null White Rice (Orange Lid) null null",
+      "brand": null,
+      "product_name": "White Rice (Orange Lid)",
+      "variant": "Long Grain",
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": 2850,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.95,
+      "present_confidence": 1,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            820,
+            455,
+            1000,
+            770
+          ],
+          "ocrText": null
+        }
+      ],
+      "notes": "Stored in a large decorative container with an orange lid. Almost full."
+    },
+    {
+      "product_key": "null White Rice (Pink Lid) null null",
+      "brand": null,
+      "product_name": "White Rice (Pink Lid)",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": 1600,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.8,
+      "present_confidence": 1,
+      "identity_confidence": 0.85,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            475,
+            477,
+            690,
+            790
+          ],
+          "ocrText": null
+        }
+      ],
+      "notes": "Stored in a decorative container with a pink lid."
+    },
+    {
+      "product_key": "null Yellow Lentils null null",
+      "brand": null,
+      "product_name": "Yellow Lentils",
+      "variant": "Toor Dal",
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 475,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.95,
+      "present_confidence": 1,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            0,
+            242,
+            90,
+            405
+          ],
+          "ocrText": null
+        }
+      ],
+      "notes": "Stored in a small, clear, airtight container. Almost full."
+    },
+    {
+      "product_key": "null Yellow Split Peas null null",
+      "brand": null,
+      "product_name": "Yellow Split Peas",
+      "variant": "Moong Dal",
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 200,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.4,
+      "present_confidence": 1,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            335,
+            242,
+            425,
+            405
+          ],
+          "ocrText": null
+        }
+      ],
+      "notes": "Stored in a small, clear, airtight container."
+    }
+  ],
+  "warnings": [
+    "Multiple items are repackaged, sizes are estimated based on container volume.",
+    "Bottom shelf is cluttered, some items may be missed or misidentified.",
+    "Item 1: Size unit missing; set to null.",
+    "Item 3: Category 'Nuts & Seeds' is not supported; using 'other'.",
+    "Item 5: Category 'Nuts & Seeds' is not supported; using 'other'.",
+    "Item 5: Size unit missing; set to null.",
+    "Item 6: Category 'Legumes' is not supported; using 'other'.",
+    "Item 6: Size unit missing; set to null.",
+    "Item 7: Category 'Nuts & Seeds' is not supported; using 'other'.",
+    "Item 7: Size unit missing; set to null.",
+    "Item 8: Size unit missing; set to null.",
+    "Item 9: Size unit missing; set to null.",
+    "Item 10: Size unit missing; set to null.",
+    "Item 11: Category 'Legumes' is not supported; using 'other'.",
+    "Item 11: Size unit missing; set to null.",
+    "Item 12: Category 'Legumes' is not supported; using 'other'.",
+    "Item 12: Size unit missing; set to null.",
+    "Item 13: Category 'Nuts & Seeds' is not supported; using 'other'.",
+    "Item 13: Size unit missing; set to null.",
+    "Item 14: Size unit missing; set to null.",
+    "Item 15: Size unit missing; set to null.",
+    "Item 16: Size unit missing; set to null.",
+    "Item 17: Category 'Legumes' is not supported; using 'other'.",
+    "Item 17: Size unit missing; set to null.",
+    "Item 18: Category 'Legumes' is not supported; using 'other'.",
+    "Item 18: Size unit missing; set to null.",
+    "Image processing finished after a quick retry."
+  ]
+}

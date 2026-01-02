@@ -1,0 +1,294 @@
+{
+  "session_id": "089b47ca-8ad7-4442-b38d-c180c327538b",
+  "captured_at": "2025-10-30T21:53:59.086Z",
+  "low_threshold_percent": 10,
+  "items": [
+    {
+      "product_key": "Almonds Whole 900 g",
+      "brand": null,
+      "product_name": "Almonds",
+      "variant": "Whole",
+      "size_amount": 900,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 800,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.89,
+      "present_confidence": 1,
+      "identity_confidence": 0.7,
+      "volume_confidence": 1,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            600,
+            47,
+            999,
+            427
+          ],
+          "ocrText": "ALMONDS"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Beans 900 g",
+      "brand": null,
+      "product_name": "Beans",
+      "variant": null,
+      "size_amount": 900,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 700,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.78,
+      "present_confidence": 1,
+      "identity_confidence": 0.7,
+      "volume_confidence": 1,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            795,
+            831,
+            1000,
+            999
+          ],
+          "ocrText": "BEANS"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Cashews Whole 900 g",
+      "brand": null,
+      "product_name": "Cashews",
+      "variant": "Whole",
+      "size_amount": 900,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 800,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.89,
+      "present_confidence": 1,
+      "identity_confidence": 0.7,
+      "volume_confidence": 1,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            55,
+            34,
+            314,
+            255
+          ],
+          "ocrText": "CASHEWS"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Corn kernels 500 g",
+      "brand": null,
+      "product_name": "Corn kernels",
+      "variant": null,
+      "size_amount": 500,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": 400,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.8,
+      "present_confidence": 1,
+      "identity_confidence": 0.7,
+      "volume_confidence": 1,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            330,
+            334,
+            432,
+            412
+          ],
+          "ocrText": "CORN KERNELS"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Nature Valley Fruit & Nut Trail Mix 250 g",
+      "brand": "Nature Valley",
+      "product_name": "Fruit & Nut Trail Mix",
+      "variant": null,
+      "size_amount": 250,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "snack",
+      "estimated_remaining_amount": 200,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.8,
+      "present_confidence": 1,
+      "identity_confidence": 1,
+      "volume_confidence": 1,
+      "images_evidence": [
+        {
+          "imageIndex": 9,
+          "bbox": [
+            88,
+            105,
+            237,
+            225
+          ],
+          "ocrText": "FRUIT\n& NUT\nTrail Mix"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Pistachios 900 g",
+      "brand": null,
+      "product_name": "Pistachios",
+      "variant": null,
+      "size_amount": 900,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 700,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.78,
+      "present_confidence": 1,
+      "identity_confidence": 0.7,
+      "volume_confidence": 1,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            133,
+            123,
+            284,
+            266
+          ],
+          "ocrText": "PISTACHIOS"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Rice 2000 g",
+      "brand": null,
+      "product_name": "Rice",
+      "variant": null,
+      "size_amount": 2000,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": 1800,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 1,
+      "identity_confidence": 0.8,
+      "volume_confidence": 1,
+      "images_evidence": [
+        {
+          "imageIndex": 5,
+          "bbox": [
+            785,
+            822,
+            988,
+            979
+          ],
+          "ocrText": "RICE"
+        },
+        {
+          "imageIndex": 7,
+          "bbox": [
+            783,
+            826,
+            982,
+            977
+          ],
+          "ocrText": "RICE"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Sugar 1000 g",
+      "brand": null,
+      "product_name": "Sugar",
+      "variant": null,
+      "size_amount": 1000,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "baking",
+      "estimated_remaining_amount": 800,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.8,
+      "present_confidence": 1,
+      "identity_confidence": 0.7,
+      "volume_confidence": 1,
+      "images_evidence": [
+        {
+          "imageIndex": 3,
+          "bbox": [
+            572,
+            573,
+            727,
+            690
+          ],
+          "ocrText": "SUGAR"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "White Beans 500 g",
+      "brand": null,
+      "product_name": "White Beans",
+      "variant": null,
+      "size_amount": 500,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 450,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 1,
+      "identity_confidence": 0.8,
+      "volume_confidence": 1,
+      "images_evidence": [
+        {
+          "imageIndex": 4,
+          "bbox": [
+            447,
+            330,
+            573,
+            393
+          ],
+          "ocrText": "WHITE BEANS"
+        }
+      ],
+      "notes": null
+    }
+  ],
+  "warnings": [
+    "Item 1: Category 'Nuts' is not supported; using 'other'.",
+    "Item 2: Category 'Legumes' is not supported; using 'other'.",
+    "Item 3: Category 'Nuts' is not supported; using 'other'.",
+    "Item 6: Category 'Nuts' is not supported; using 'other'.",
+    "Item 9: Category 'Legumes' is not supported; using 'other'."
+  ]
+}

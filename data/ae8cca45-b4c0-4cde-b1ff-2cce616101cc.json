@@ -1,0 +1,262 @@
+{
+  "session_id": "ae8cca45-b4c0-4cde-b1ff-2cce616101cc",
+  "captured_at": "2025-10-30T22:01:01.082Z",
+  "low_threshold_percent": 10,
+  "items": [
+    {
+      "product_key": "Kirkland Signature Pistachios 1.5kg",
+      "brand": "Kirkland Signature",
+      "product_name": "Pistachios",
+      "variant": null,
+      "size_amount": 1.5,
+      "size_unit": "kg",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            36,
+            37,
+            200,
+            210
+          ],
+          "ocrText": "Kirkland\nITEM 10528\nPRODUCT OF INDIA"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Acacia Rice 2kg",
+      "brand": "Acacia",
+      "product_name": "Rice",
+      "variant": null,
+      "size_amount": 2,
+      "size_unit": "kg",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.95,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 4,
+          "bbox": [
+            472,
+            484,
+            705,
+            809
+          ],
+          "ocrText": "Acacia\nSpring Flowers"
+        },
+        {
+          "imageIndex": 7,
+          "bbox": [
+            734,
+            733,
+            934,
+            810
+          ],
+          "ocrText": "Polyset"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Nature Valley Fruit & Nut Trail Mix 240g",
+      "brand": "Nature Valley",
+      "product_name": "Fruit & Nut Trail Mix",
+      "variant": null,
+      "size_amount": 240,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "snack",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.6,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 8,
+          "bbox": [
+            64,
+            888,
+            173,
+            974
+          ],
+          "ocrText": "NATURE VALLEY\nFRUIT\n& NUT\nGranola Bars\nTrail Mix"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Plain Rice 2kg",
+      "brand": null,
+      "product_name": "Plain Rice",
+      "variant": null,
+      "size_amount": 2,
+      "size_unit": "kg",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.8,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 5,
+          "bbox": [
+            180,
+            375,
+            370,
+            492
+          ],
+          "ocrText": "Pistachios"
+        }
+      ],
+      "notes": "Container has floral print, label is partially obscured."
+    },
+    {
+      "product_key": "Unidentified Lentils 1kg",
+      "brand": null,
+      "product_name": "Unidentified Lentils",
+      "variant": null,
+      "size_amount": 1,
+      "size_unit": "kg",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 6,
+          "bbox": [
+            547,
+            556,
+            738,
+            741
+          ],
+          "ocrText": "Blessed\nSpring Flowers"
+        }
+      ],
+      "notes": "Green lentils."
+    },
+    {
+      "product_key": "Unidentified Sugar 500g",
+      "brand": null,
+      "product_name": "Unidentified Sugar",
+      "variant": null,
+      "size_amount": 500,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "baking",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.95,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 2,
+          "bbox": [
+            501,
+            495,
+            627,
+            631
+          ],
+          "ocrText": "Sugar"
+        }
+      ],
+      "notes": "White granulated sugar in a clear container."
+    },
+    {
+      "product_key": "Unidentified White Rice 2kg",
+      "brand": null,
+      "product_name": "Unidentified White Rice",
+      "variant": null,
+      "size_amount": 2,
+      "size_unit": "kg",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 5,
+          "bbox": [
+            184,
+            375,
+            368,
+            489
+          ],
+          "ocrText": "Acacia"
+        }
+      ],
+      "notes": "Container has floral print."
+    },
+    {
+      "product_key": "Unidentified Yellow Lentils 1kg",
+      "brand": null,
+      "product_name": "Unidentified Yellow Lentils",
+      "variant": null,
+      "size_amount": 1,
+      "size_unit": "kg",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 1,
+          "bbox": [
+            270,
+            326,
+            373,
+            370
+          ],
+          "ocrText": "Dal"
+        }
+      ],
+      "notes": "Yellow split peas or lentils."
+    }
+  ],
+  "warnings": [
+    "Item 1: Category 'nuts' is not supported; using 'other'.",
+    "Item 5: Category 'legumes' is not supported; using 'other'.",
+    "Item 8: Category 'legumes' is not supported; using 'other'."
+  ]
+}

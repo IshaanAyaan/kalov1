@@ -1,0 +1,152 @@
+{
+  "stores": [
+    {
+      "id": "phx-frys-camelback",
+      "name": "Fry's Food & Drug - E Camelback Rd",
+      "latitude": 33.5092,
+      "longitude": -112.0297,
+      "currency": "USD",
+      "offers": [
+        {
+          "keywords": ["cheerios", "cereal", "oats", "breakfast"],
+          "item_name": "General Mills Cheerios Cereal 18 oz",
+          "unit_size": "18 oz",
+          "price": 4.29,
+          "product_url": "https://www.frysfood.com/p/general-mills-cheerios-cereal/0001600040190"
+        },
+        {
+          "keywords": ["pasta", "spaghetti", "linguine"],
+          "item_name": "Barilla Spaghetti Pasta 16 oz",
+          "unit_size": "16 oz",
+          "price": 1.49,
+          "product_url": "https://www.frysfood.com/p/barilla-classic-blue-box-spaghetti-pasta/0007680800108"
+        },
+        {
+          "keywords": ["beans", "canned beans", "black beans"],
+          "item_name": "Kroger Black Beans 15 oz",
+          "unit_size": "15 oz",
+          "price": 0.99,
+          "product_url": "https://www.frysfood.com/p/kroger-black-beans/0001111084550"
+        },
+        {
+          "keywords": ["water", "bottled water", "purified water"],
+          "item_name": "Kroger Purified Drinking Water 24x16.9 fl oz",
+          "unit_size": "24 x 16.9 fl oz",
+          "price": 4.99,
+          "product_url": "https://www.frysfood.com/p/kroger-purified-drinking-water/0001111041899"
+        }
+      ]
+    },
+    {
+      "id": "phx-safeway-arcadia",
+      "name": "Safeway - Arcadia",
+      "latitude": 33.4986,
+      "longitude": -111.9839,
+      "currency": "USD",
+      "offers": [
+        {
+          "keywords": ["pasta", "penne", "fusilli"],
+          "item_name": "Signature SELECT Penne Rigate Pasta 16 oz",
+          "unit_size": "16 oz",
+          "price": 1.69,
+          "product_url": "https://www.safeway.com/shop/product-details.960186992.html"
+        },
+        {
+          "keywords": ["canned vegetables", "corn", "canned corn"],
+          "item_name": "Green Giant Sweet Corn 15 oz",
+          "unit_size": "15 oz",
+          "price": 1.49,
+          "product_url": "https://www.safeway.com/shop/product-details.960183575.html"
+        },
+        {
+          "keywords": ["chili", "canned chili"],
+          "item_name": "Hormel Chili with Beans 15 oz",
+          "unit_size": "15 oz",
+          "price": 2.79,
+          "product_url": "https://www.safeway.com/shop/product-details.960038287.html"
+        },
+        {
+          "keywords": ["water", "sparkling water"],
+          "item_name": "Signature SELECT Sparkling Water 8x12 fl oz",
+          "unit_size": "8 x 12 fl oz",
+          "price": 3.99,
+          "product_url": "https://www.safeway.com/shop/product-details.960382345.html"
+        }
+      ]
+    },
+    {
+      "id": "tempe-sprouts-apache",
+      "name": "Sprouts Farmers Market - Apache Blvd",
+      "latitude": 33.4148,
+      "longitude": -111.9093,
+      "currency": "USD",
+      "offers": [
+        {
+          "keywords": ["oats", "oatmeal", "rolled oats"],
+          "item_name": "Sprouts Organic Rolled Oats 32 oz",
+          "unit_size": "32 oz",
+          "price": 5.99,
+          "product_url": "https://www.sprouts.com/product/rolled-oats-organic/"
+        },
+        {
+          "keywords": ["beans", "garbanzo", "chickpeas"],
+          "item_name": "Sprouts Organic Garbanzo Beans 15 oz",
+          "unit_size": "15 oz",
+          "price": 1.59,
+          "product_url": "https://www.sprouts.com/product/garbanzo-beans-organic/"
+        },
+        {
+          "keywords": ["broth", "vegetable broth", "stock"],
+          "item_name": "Pacific Foods Organic Vegetable Broth 32 oz",
+          "unit_size": "32 oz",
+          "price": 3.79,
+          "product_url": "https://www.sprouts.com/product/pacific-foods-organic-vegetable-broth/"
+        },
+        {
+          "keywords": ["water", "mineral water", "sparkling"],
+          "item_name": "Topo Chico Mineral Water 12x12 fl oz",
+          "unit_size": "12 x 12 fl oz",
+          "price": 13.99,
+          "product_url": "https://www.sprouts.com/product/topo-chico-mineral-water/"
+        }
+      ]
+    },
+    {
+      "id": "scottsdale-costco-flw",
+      "name": "Costco Wholesale - Frank Lloyd Wright Blvd",
+      "latitude": 33.6239,
+      "longitude": -111.9253,
+      "currency": "USD",
+      "offers": [
+        {
+          "keywords": ["rice", "basmati", "grains"],
+          "item_name": "Kirkland Signature Basmati Rice 20 lb",
+          "unit_size": "20 lb",
+          "price": 19.99,
+          "product_url": "https://www.costco.com/kirkland-signature-basmati-rice-20-lb.product.100145435.html"
+        },
+        {
+          "keywords": ["beans", "black beans", "canned beans"],
+          "item_name": "Kirkland Organic Black Beans 8x15 oz",
+          "unit_size": "8 x 15 oz",
+          "price": 8.99,
+          "product_url": "https://www.costco.com/kirkland-signature-organic-black-beans%2c-8-15-oz.product.100399884.html"
+        },
+        {
+          "keywords": ["pasta", "penne", "variety pack"],
+          "item_name": "Garofalo Italian Pasta Variety Pack 6x17.6 oz",
+          "unit_size": "6 x 17.6 oz",
+          "price": 10.79,
+          "product_url": "https://www.costco.com/garofalo-organic-pasta-variety-pack%2c-6-17.6-oz.product.100310115.html"
+        },
+        {
+          "keywords": ["water", "bottled water", "spring"],
+          "item_name": "Kirkland Premium Drinking Water 40x16.9 fl oz",
+          "unit_size": "40 x 16.9 fl oz",
+          "price": 4.29,
+          "product_url": "https://www.costco.com/kirkland-signature-premium-drinking-water%2c-16.9-fl-oz%2c-40-pack.product.100411703.html"
+        }
+      ]
+    }
+  ]
+}

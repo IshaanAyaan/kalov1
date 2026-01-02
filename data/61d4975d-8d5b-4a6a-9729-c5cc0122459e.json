@@ -1,0 +1,317 @@
+{
+  "session_id": "61d4975d-8d5b-4a6a-9729-c5cc0122459e",
+  "captured_at": "2025-10-30T21:41:57.629Z",
+  "low_threshold_percent": 10,
+  "items": [
+    {
+      "product_key": "Acacia Spring Flowers Rice 5000 g",
+      "brand": "Acacia",
+      "product_name": "Spring Flowers Rice",
+      "variant": null,
+      "size_amount": 5000,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 4500,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            738,
+            440,
+            959,
+            756
+          ],
+          "ocrText": "Acacia\nSpring Flowers\nRice"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Acacia Spring Flowers Rice 5000 g x1",
+      "brand": "Acacia",
+      "product_name": "Spring Flowers Rice",
+      "variant": null,
+      "size_amount": 5000,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 4500,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 5,
+          "bbox": [
+            437,
+            462,
+            637,
+            751
+          ],
+          "ocrText": "Acacia\nSpring Flowers"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "KIRKLAND Signature Chewy Protein 46g",
+      "brand": "KIRKLAND Signature",
+      "product_name": "Chewy Protein",
+      "variant": "Trail Mix",
+      "size_amount": 46,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 46,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 8,
+          "bbox": [
+            0,
+            870,
+            121,
+            962
+          ],
+          "ocrText": "KIRKLAND\nCHEWY\nPROTEIN"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Nature Valley Fruit & Nut Chewy Granola Bars 48 count",
+      "brand": "Nature Valley",
+      "product_name": "Fruit & Nut Chewy Granola Bars",
+      "variant": "Trail Mix",
+      "size_amount": 48,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 48,
+      "estimated_remaining_unit": "count",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 8,
+          "bbox": [
+            169,
+            847,
+            457,
+            996
+          ],
+          "ocrText": "NATURE VALLEY\nFRUIT\n& NUT\nChewy Granola Bars\nTrail Mix\n48"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Unbranded Cashews 1000 g",
+      "brand": null,
+      "product_name": "Cashews",
+      "variant": null,
+      "size_amount": 1000,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 600,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.6,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            30,
+            47,
+            164,
+            226
+          ],
+          "ocrText": "Cashews"
+        }
+      ],
+      "notes": "Cashews in a large clear plastic container with red lid."
+    },
+    {
+      "product_key": "Unbranded Chickpeas 500 g",
+      "brand": null,
+      "product_name": "Chickpeas",
+      "variant": null,
+      "size_amount": 500,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 300,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.6,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 3,
+          "bbox": [
+            282,
+            279,
+            359,
+            466
+          ],
+          "ocrText": "Chickpeas"
+        }
+      ],
+      "notes": "Chickpeas in a clear plastic container."
+    },
+    {
+      "product_key": "Unbranded Lentils 500 g",
+      "brand": null,
+      "product_name": "Lentils",
+      "variant": null,
+      "size_amount": 500,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 450,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 5,
+          "bbox": [
+            482,
+            480,
+            641,
+            749
+          ],
+          "ocrText": "Lentils"
+        }
+      ],
+      "notes": "Green lentils in a clear plastic container with a floral design."
+    },
+    {
+      "product_key": "Unbranded Millet 500 g",
+      "brand": null,
+      "product_name": "Millet",
+      "variant": null,
+      "size_amount": 500,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": 450,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 3,
+          "bbox": [
+            0,
+            247,
+            147,
+            459
+          ],
+          "ocrText": "Millet"
+        }
+      ],
+      "notes": "Millet in a clear plastic container."
+    },
+    {
+      "product_key": "Unbranded Pistachios 500 g",
+      "brand": "KIRKLAND Signature",
+      "product_name": "Pistachios",
+      "variant": null,
+      "size_amount": 500,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 400,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.8,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 1,
+          "bbox": [
+            175,
+            174,
+            311,
+            323
+          ],
+          "ocrText": "KIRKLAND\nPistachios"
+        }
+      ],
+      "notes": "Pistachios in a clear plastic container with a red lid."
+    },
+    {
+      "product_key": "Unbranded Sugar 1000 g",
+      "brand": null,
+      "product_name": "Sugar",
+      "variant": null,
+      "size_amount": 1000,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "baking",
+      "estimated_remaining_amount": 800,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.8,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 3,
+          "bbox": [
+            571,
+            576,
+            682,
+            791
+          ],
+          "ocrText": "Sugar"
+        }
+      ],
+      "notes": "Sugar in a clear plastic container with a white lid."
+    }
+  ],
+  "warnings": [
+    "Item 1: Category 'Rice' is not supported; using 'other'.",
+    "Item 2: Category 'Rice' is not supported; using 'other'.",
+    "Item 3: Category 'Granola Bars' is not supported; using 'other'.",
+    "Item 4: Category 'Granola Bars' is not supported; using 'other'.",
+    "Item 5: Category 'Nuts' is not supported; using 'other'.",
+    "Item 6: Category 'Legumes' is not supported; using 'other'.",
+    "Item 7: Category 'Legumes' is not supported; using 'other'.",
+    "Item 9: Category 'Nuts' is not supported; using 'other'."
+  ]
+}

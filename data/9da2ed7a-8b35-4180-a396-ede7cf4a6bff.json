@@ -1,0 +1,350 @@
+{
+  "session_id": "9da2ed7a-8b35-4180-a396-ede7cf4a6bff",
+  "captured_at": "2025-10-30T21:18:38.275Z",
+  "low_threshold_percent": 10,
+  "items": [
+    {
+      "product_key": "Acacia Spring Flower Rice 1count count",
+      "brand": "Acacia",
+      "product_name": "Spring Flower Rice",
+      "variant": null,
+      "size_amount": 1,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 1,
+      "estimated_remaining_unit": "count",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.7,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            563,
+            530,
+            616,
+            646
+          ],
+          "ocrText": "Acacia\nSpring Flower\n1.5 kg"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Kirkland Cashews 38 oz",
+      "brand": "Kirkland",
+      "product_name": "Cashews",
+      "variant": null,
+      "size_amount": 1077,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 38,
+      "estimated_remaining_unit": "oz",
+      "estimated_remaining_percent": 0.8,
+      "present_confidence": 0.9,
+      "identity_confidence": 1,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 1,
+          "bbox": [
+            361,
+            258,
+            441,
+            404
+          ],
+          "ocrText": "Kirkland\nCashews\nNET WT 38 OZ (2.13 LB) 1.07 KG"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Kirkland Chewy Protein Bars x42",
+      "brand": "Kirkland",
+      "product_name": "Chewy Protein Bars",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": "count",
+      "package_count": 42,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 42,
+      "estimated_remaining_unit": "count",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.7,
+      "images_evidence": [
+        {
+          "imageIndex": 11,
+          "bbox": [
+            458,
+            806,
+            788,
+            975
+          ],
+          "ocrText": "KIRKLAND\nCHEWY\nPROTEIN\n10g\nPROTEIN\nPEANUT BUTTER &\nSEMISWEET\nCHOCOLATE CHIP\n42\nBARS"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Nature Valley Fruit & Nut Trail Mix 48count count",
+      "brand": "Nature Valley",
+      "product_name": "Fruit & Nut Trail Mix",
+      "variant": null,
+      "size_amount": 48,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 48,
+      "estimated_remaining_unit": "count",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 11,
+          "bbox": [
+            451,
+            471,
+            776,
+            744
+          ],
+          "ocrText": "MADE WITH REAL FRUIT\nNATURE VALLEY\nFRUIT\n&\nNUT\nTrail Mix\n48\nBARS\nREAL\nALMONDS, PEANUTS\n& CRANBERRIES\nNO\nARTIFICIAL\nFLAVORS\nOR COLORS\n8g\nWHOLE GRAIN\nPER SERVING"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Generic Mediterranean Sea Salt 1count count",
+      "brand": null,
+      "product_name": "Mediterranean Sea Salt",
+      "variant": null,
+      "size_amount": 1,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 1,
+      "estimated_remaining_unit": "count",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.7,
+      "images_evidence": [
+        {
+          "imageIndex": 2,
+          "bbox": [
+            637,
+            705,
+            705,
+            816
+          ],
+          "ocrText": "MEDITERRANEAN\nSEA SALT"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Generic Popcorn 1count count",
+      "brand": null,
+      "product_name": "Popcorn",
+      "variant": null,
+      "size_amount": 1,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 1,
+      "estimated_remaining_unit": "count",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 2,
+          "bbox": [
+            516,
+            377,
+            572,
+            486
+          ],
+          "ocrText": "POPCORN"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Generic White Beans 1count count",
+      "brand": null,
+      "product_name": "White Beans",
+      "variant": null,
+      "size_amount": 1,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 1,
+      "estimated_remaining_unit": "count",
+      "estimated_remaining_percent": 0.5,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.6,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 2,
+          "bbox": [
+            577,
+            564,
+            621,
+            675
+          ],
+          "ocrText": "WHITE BEANS"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Generic Yellow Lentils 1count count",
+      "brand": null,
+      "product_name": "Yellow Lentils",
+      "variant": null,
+      "size_amount": 1,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 1,
+      "estimated_remaining_unit": "count",
+      "estimated_remaining_percent": 0.7,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.6,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 8,
+          "bbox": [
+            831,
+            734,
+            890,
+            832
+          ],
+          "ocrText": "YELLOW"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Goody's Peanuts 1count count",
+      "brand": "Goody's",
+      "product_name": "Peanuts",
+      "variant": null,
+      "size_amount": 1,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 1,
+      "estimated_remaining_unit": "count",
+      "estimated_remaining_percent": 0.8,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 9,
+          "bbox": [
+            446,
+            425,
+            488,
+            500
+          ],
+          "ocrText": "Goody's\nPEANUTS"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Generic Pistachios 1count count",
+      "brand": null,
+      "product_name": "Pistachios",
+      "variant": null,
+      "size_amount": 1,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 1,
+      "estimated_remaining_unit": "count",
+      "estimated_remaining_percent": 0.6,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 7,
+          "bbox": [
+            743,
+            860,
+            784,
+            962
+          ],
+          "ocrText": "Pistachios"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Honey Maid Honey Grahams 4 Boxes",
+      "brand": "Honey Maid",
+      "product_name": "Honey Grahams",
+      "variant": null,
+      "size_amount": 4,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 4,
+      "estimated_remaining_unit": "count",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 11,
+          "bbox": [
+            672,
+            764,
+            774,
+            872
+          ],
+          "ocrText": "Honey Maid\n4\nBOXES"
+        }
+      ],
+      "notes": null
+    }
+  ],
+  "warnings": [
+    "Item 1: Category 'food' is not supported; using 'other'.",
+    "Item 2: Category 'food' is not supported; using 'other'.",
+    "Item 3: Category 'food' is not supported; using 'other'.",
+    "Item 4: Category 'food' is not supported; using 'other'.",
+    "Item 5: Category 'food' is not supported; using 'other'.",
+    "Item 6: Category 'food' is not supported; using 'other'.",
+    "Item 7: Category 'food' is not supported; using 'other'.",
+    "Item 8: Category 'food' is not supported; using 'other'.",
+    "Item 9: Category 'food' is not supported; using 'other'.",
+    "Item 10: Category 'food' is not supported; using 'other'.",
+    "Item 11: Category 'food' is not supported; using 'other'."
+  ]
+}

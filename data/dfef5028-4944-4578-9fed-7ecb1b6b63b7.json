@@ -1,0 +1,312 @@
+{
+  "session_id": "dfef5028-4944-4578-9fed-7ecb1b6b63b7",
+  "captured_at": "2025-10-30T21:19:02.258Z",
+  "low_threshold_percent": 20,
+  "items": [
+    {
+      "product_key": "Campbell's Tomato Noodle 10.75 oz",
+      "brand": "Campbell's",
+      "product_name": "Tomato Noodle",
+      "variant": null,
+      "size_amount": 305,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": 305,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 1,
+      "identity_confidence": 0.95,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            408,
+            663,
+            496,
+            779
+          ],
+          "ocrText": "Campbell's\nCLASSICS\nTOMATO\nNOODLE"
+        },
+        {
+          "imageIndex": 4,
+          "bbox": [
+            550,
+            65,
+            615,
+            144
+          ],
+          "ocrText": "Campbell's\nCLASSICS\nTOMATO\nNOODLE"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Campbell's Cream of Mushroom Soup 10.5 oz",
+      "brand": "Campbell's",
+      "product_name": "Cream of Mushroom Soup",
+      "variant": null,
+      "size_amount": 298,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": 298,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 1,
+      "identity_confidence": 0.95,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 2,
+          "bbox": [
+            657,
+            657,
+            723,
+            732
+          ],
+          "ocrText": "Campbells\nCream of\nMushroom\nSOUP."
+        },
+        {
+          "imageIndex": 7,
+          "bbox": [
+            598,
+            660,
+            665,
+            732
+          ],
+          "ocrText": "Campbell's\nCream of\nMushroom\nSOUP"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Campbell's Old Fashioned Tomato Rice 10.75 oz",
+      "brand": "Campbell's",
+      "product_name": "Old Fashioned Tomato Rice",
+      "variant": null,
+      "size_amount": 305,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": 305,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 1,
+      "identity_confidence": 0.95,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 5,
+          "bbox": [
+            334,
+            331,
+            401,
+            402
+          ],
+          "ocrText": "Campbells\nOLD FASHIONED\nTOMATO RICE"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Hunt's Petite Diced Tomatoes 14.5 oz",
+      "brand": "Hunt's",
+      "product_name": "Petite Diced Tomatoes",
+      "variant": null,
+      "size_amount": 411,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 411,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 1,
+      "identity_confidence": 0.95,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 4,
+          "bbox": [
+            310,
+            255,
+            374,
+            334
+          ],
+          "ocrText": "Hunt's\nPetite\nDiced\nTomatoes"
+        },
+        {
+          "imageIndex": 5,
+          "bbox": [
+            313,
+            256,
+            375,
+            332
+          ],
+          "ocrText": "Hunt's\nPetite\nDiced\nTomatoes"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Progresso Distinctive Rich French Onion 18.5 oz",
+      "brand": "Progresso",
+      "product_name": "Distinctive Rich French Onion",
+      "variant": null,
+      "size_amount": 525,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": 525,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 1,
+      "identity_confidence": 0.95,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 2,
+          "bbox": [
+            482,
+            483,
+            546,
+            559
+          ],
+          "ocrText": "PROGRESS O\nDISTINCTIVE RICH\nFrench Onion"
+        },
+        {
+          "imageIndex": 3,
+          "bbox": [
+            479,
+            487,
+            546,
+            560
+          ],
+          "ocrText": "PROGRESS O\nDISTINCTIVE RICH\nFrench Onion"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Progresso Traditional Roasted Chicken Broth 14.5 oz",
+      "brand": "Progresso",
+      "product_name": "Traditional Roasted Chicken Broth",
+      "variant": null,
+      "size_amount": 411,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 411,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 1,
+      "identity_confidence": 0.95,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 6,
+          "bbox": [
+            553,
+            551,
+            620,
+            625
+          ],
+          "ocrText": "PROGRESS O\nTraditional\nRoasted Chicken Broth"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Swanson Beef Broth 14.5 oz",
+      "brand": "Swanson",
+      "product_name": "Beef Broth",
+      "variant": null,
+      "size_amount": 411,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 411,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 1,
+      "identity_confidence": 0.95,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 3,
+          "bbox": [
+            674,
+            664,
+            733,
+            729
+          ],
+          "ocrText": "Swanson\nBeef\nBroth\n317 21123802"
+        },
+        {
+          "imageIndex": 7,
+          "bbox": [
+            663,
+            667,
+            726,
+            733
+          ],
+          "ocrText": "Swanson\nBeef\nBroth"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Wolf Brand Chili No Beans 15 oz",
+      "brand": "Wolf Brand",
+      "product_name": "Chili",
+      "variant": "No Beans",
+      "size_amount": 425,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": 425,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 1,
+      "identity_confidence": 0.95,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 5,
+          "bbox": [
+            499,
+            499,
+            568,
+            568
+          ],
+          "ocrText": "WOLF\nBRAND\nCHILI\nNO BEANS"
+        },
+        {
+          "imageIndex": 6,
+          "bbox": [
+            498,
+            499,
+            569,
+            569
+          ],
+          "ocrText": "WOLF\nBRAND\nCHILI\nNO BEANS"
+        }
+      ],
+      "notes": null
+    }
+  ],
+  "warnings": [
+    "Item 4: Category 'canned tomatoes' is not supported; using 'other'.",
+    "Item 6: Category 'canned broth' is not supported; using 'other'.",
+    "Item 7: Category 'canned broth' is not supported; using 'other'."
+  ]
+}

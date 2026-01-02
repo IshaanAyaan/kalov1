@@ -1,0 +1,290 @@
+{
+  "session_id": "a7ed5bb5-b44d-47dd-8118-dd5f42f4d1f2",
+  "captured_at": "2025-10-29T05:49:26.769Z",
+  "low_threshold_percent": 10,
+  "items": [
+    {
+      "product_key": "General Mills Cheerios 340 g",
+      "brand": "General Mills",
+      "product_name": "Cheerios",
+      "variant": null,
+      "size_amount": 340,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            747,
+            747,
+            877,
+            762
+          ],
+          "ocrText": "Cheerios"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            875,
+            745,
+            914,
+            763
+          ],
+          "ocrText": "340g"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Kellogg's Corn Flakes 18 oz",
+      "brand": "Kellogg's",
+      "product_name": "Corn Flakes",
+      "variant": null,
+      "size_amount": 510,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            749,
+            766,
+            878,
+            782
+          ],
+          "ocrText": "CORN FLAKES"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            876,
+            765,
+            914,
+            782
+          ],
+          "ocrText": "18 oz"
+        }
+      ],
+      "notes": "Normalized oz to g"
+    },
+    {
+      "product_key": "Lipton Tea Bags 100 count",
+      "brand": "Lipton",
+      "product_name": "Tea Bags",
+      "variant": null,
+      "size_amount": 100,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "beverage",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            212,
+            565,
+            272,
+            576
+          ],
+          "ocrText": "LIPTON"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            269,
+            562,
+            325,
+            574
+          ],
+          "ocrText": "TEA BAGS"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            324,
+            561,
+            373,
+            576
+          ],
+          "ocrText": "100"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Ragu Pasta Sauce 24 oz",
+      "brand": "Ragu",
+      "product_name": "Pasta Sauce",
+      "variant": null,
+      "size_amount": 680,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            616,
+            183,
+            740,
+            202
+          ],
+          "ocrText": "Ragu"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            618,
+            198,
+            740,
+            217
+          ],
+          "ocrText": "Pasta Sauce"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            744,
+            202,
+            783,
+            217
+          ],
+          "ocrText": "24 oz"
+        }
+      ],
+      "notes": "Normalized oz to g"
+    },
+    {
+      "product_key": "Spice Islands Garlic Powder 10 oz",
+      "brand": "Spice Islands",
+      "product_name": "Garlic Powder",
+      "variant": null,
+      "size_amount": 283,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "spice",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            374,
+            182,
+            535,
+            199
+          ],
+          "ocrText": "SPICE ISLANDS"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            376,
+            200,
+            532,
+            216
+          ],
+          "ocrText": "Garlic Powder"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            538,
+            199,
+            574,
+            214
+          ],
+          "ocrText": "10 oz"
+        }
+      ],
+      "notes": "Normalized oz to g"
+    },
+    {
+      "product_key": "Taco Seasoning Mix 1 oz",
+      "brand": null,
+      "product_name": "Taco Seasoning Mix",
+      "variant": null,
+      "size_amount": 28,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "spice",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            586,
+            497,
+            703,
+            512
+          ],
+          "ocrText": "TACO SEASONING"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            703,
+            496,
+            736,
+            510
+          ],
+          "ocrText": "MIX"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            738,
+            497,
+            765,
+            511
+          ],
+          "ocrText": "1 oz"
+        }
+      ],
+      "notes": "Normalized oz to g. Brand not clear."
+    }
+  ],
+  "warnings": [
+    "Item 4: Category 'Sauce' is not supported; using 'other'."
+  ]
+}

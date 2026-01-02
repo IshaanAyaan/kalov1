@@ -1,0 +1,163 @@
+{
+  "session_id": "4c5315ae-b021-4fc8-9cb0-ddb0c1c0a9f1",
+  "captured_at": "2025-10-29T05:41:45.998Z",
+  "low_threshold_percent": 10,
+  "items": [
+    {
+      "product_key": "Kellogg's Cereals 15oz",
+      "brand": "Kellogg's",
+      "product_name": "Cereals",
+      "variant": null,
+      "size_amount": 425,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            341,
+            429,
+            378,
+            490
+          ],
+          "ocrText": "15oz"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Kellogg's Cereals 18.2oz",
+      "brand": "Kellogg's",
+      "product_name": "Cereals",
+      "variant": null,
+      "size_amount": 516,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            488,
+            367,
+            525,
+            419
+          ],
+          "ocrText": "18.2oz"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Kellogg's Cereals 19.1oz",
+      "brand": "Kellogg's",
+      "product_name": "Cereals",
+      "variant": null,
+      "size_amount": 541,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            528,
+            364,
+            558,
+            416
+          ],
+          "ocrText": "19.1oz"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Quaker Oatmeal 18oz",
+      "brand": "Quaker",
+      "product_name": "Oatmeal",
+      "variant": null,
+      "size_amount": 510,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            483,
+            273,
+            510,
+            313
+          ],
+          "ocrText": "18oz"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Tropicana Orange Juice 52oz",
+      "brand": "Tropicana",
+      "product_name": "Orange Juice",
+      "variant": null,
+      "size_amount": 1537,
+      "size_unit": "mL",
+      "package_count": 1,
+      "barcode": null,
+      "category": "beverage",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            152,
+            298,
+            184,
+            361
+          ],
+          "ocrText": "52fl oz"
+        }
+      ],
+      "notes": null
+    }
+  ],
+  "warnings": [
+    "Item 1: Category 'Boxed Goods' is not supported; using 'other'.",
+    "Item 2: Category 'Boxed Goods' is not supported; using 'other'.",
+    "Item 3: Category 'Boxed Goods' is not supported; using 'other'.",
+    "Item 4: Category 'Boxed Goods' is not supported; using 'other'."
+  ]
+}

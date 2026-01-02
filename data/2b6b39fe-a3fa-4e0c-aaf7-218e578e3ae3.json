@@ -1,0 +1,102 @@
+{
+  "session_id": "2b6b39fe-a3fa-4e0c-aaf7-218e578e3ae3",
+  "captured_at": "2025-10-29T05:38:27.665Z",
+  "low_threshold_percent": 0.1,
+  "items": [
+    {
+      "product_key": "General Mills Cheerios 340g",
+      "brand": "General Mills",
+      "product_name": "Cheerios",
+      "variant": null,
+      "size_amount": 340,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            1024,
+            452,
+            1088,
+            519
+          ],
+          "ocrText": "Cheerios"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Kellogg's Corn Flakes 500g",
+      "brand": "Kellogg's",
+      "product_name": "Corn Flakes",
+      "variant": null,
+      "size_amount": 500,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            1077,
+            453,
+            1136,
+            520
+          ],
+          "ocrText": "CORN FLAKES"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Quaker Oats Oatmeal 425g",
+      "brand": "Quaker",
+      "product_name": "Oatmeal",
+      "variant": null,
+      "size_amount": 425,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            1123,
+            453,
+            1172,
+            520
+          ],
+          "ocrText": "OATS"
+        }
+      ],
+      "notes": null
+    }
+  ],
+  "warnings": [
+    "Item 1: Category 'cereal' normalized to 'pantry'.",
+    "Item 2: Category 'cereal' normalized to 'pantry'.",
+    "Item 3: Category 'cereal' normalized to 'pantry'."
+  ]
+}

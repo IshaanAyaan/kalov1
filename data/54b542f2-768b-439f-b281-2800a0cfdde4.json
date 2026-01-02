@@ -1,0 +1,788 @@
+{
+  "session_id": "54b542f2-768b-439f-b281-2800a0cfdde4",
+  "captured_at": "2025-10-30T21:22:17.622Z",
+  "low_threshold_percent": 0.25,
+  "items": [
+    {
+      "product_key": "BBQ Sauce",
+      "brand": null,
+      "product_name": "BBQ Sauce",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.5,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            380,
+            45,
+            440,
+            245
+          ],
+          "ocrText": ""
+        }
+      ],
+      "notes": "Brand is obscured."
+    },
+    {
+      "product_key": "Bush's Chili Beans 454 g",
+      "brand": "Bush's",
+      "product_name": "Chili Beans",
+      "variant": null,
+      "size_amount": 454,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": 454,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.95,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.95,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            0,
+            285,
+            120,
+            405
+          ],
+          "ocrText": "BUSH'S Chili"
+        }
+      ],
+      "notes": "Size estimated based on standard 16 oz can."
+    },
+    {
+      "product_key": "Campbell's Chicken Noodle Soup 305 g",
+      "brand": "Campbell's",
+      "product_name": "Chicken Noodle Soup",
+      "variant": null,
+      "size_amount": 305,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": 305,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.98,
+      "identity_confidence": 0.95,
+      "volume_confidence": 0.95,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            280,
+            420,
+            380,
+            500
+          ],
+          "ocrText": "Campbell's CHICKEN"
+        }
+      ],
+      "notes": "Size estimated based on standard 10.75 oz can."
+    },
+    {
+      "product_key": "Campbell's Cream of Mushroom Soup 298 g x3",
+      "brand": "Campbell's",
+      "product_name": "Cream of Mushroom Soup",
+      "variant": null,
+      "size_amount": 298,
+      "size_unit": "g",
+      "package_count": 3,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": 298,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.98,
+      "identity_confidence": 0.95,
+      "volume_confidence": 0.95,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            655,
+            580,
+            765,
+            670
+          ],
+          "ocrText": "Campbell's Cream of Mushroom SOUP"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            280,
+            360,
+            380,
+            430
+          ],
+          "ocrText": "Campbell's Cream of Mushroom"
+        }
+      ],
+      "notes": "Size estimated based on standard 10.5 oz can."
+    },
+    {
+      "product_key": "Campbell's Tomato Noodle Soup 305 g",
+      "brand": "Campbell's",
+      "product_name": "Tomato Noodle Soup",
+      "variant": "Classics",
+      "size_amount": 305,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": 305,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.95,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.95,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            560,
+            85,
+            660,
+            245
+          ],
+          "ocrText": "Campbell's CLASSICS TOMATO NOODLE"
+        }
+      ],
+      "notes": "Size estimated based on standard 10.75 oz can."
+    },
+    {
+      "product_key": "Campbell's Tomato Rice Soup 312 g",
+      "brand": "Campbell's",
+      "product_name": "Tomato Rice Soup",
+      "variant": "Old Fashioned",
+      "size_amount": 312,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": 312,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.95,
+      "identity_confidence": 0.95,
+      "volume_confidence": 0.95,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            505,
+            335,
+            615,
+            465
+          ],
+          "ocrText": "Campbell's OLD FASHIONED TOMATO RICE"
+        }
+      ],
+      "notes": "Size estimated based on standard 11 oz can."
+    },
+    {
+      "product_key": "Canned Soup 300 g x10",
+      "brand": null,
+      "product_name": "Canned Soup",
+      "variant": null,
+      "size_amount": 300,
+      "size_unit": "g",
+      "package_count": 10,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": 300,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.3,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            440,
+            340,
+            680,
+            580
+          ],
+          "ocrText": ""
+        }
+      ],
+      "notes": "Large stack of cans, likely assorted Campbell's soups, brands and variants are obscured."
+    },
+    {
+      "product_key": "Chicken Broth 946 mL",
+      "brand": null,
+      "product_name": "Chicken Broth",
+      "variant": null,
+      "size_amount": 946,
+      "size_unit": "mL",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 946,
+      "estimated_remaining_unit": "mL",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            0,
+            610,
+            85,
+            720
+          ],
+          "ocrText": "Chicken Broth"
+        }
+      ],
+      "notes": "Brand is not visible. Size estimated based on standard 32 fl oz carton."
+    },
+    {
+      "product_key": "Emerald Whole Cashews",
+      "brand": "Emerald",
+      "product_name": "Whole Cashews",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "snack",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            335,
+            0,
+            415,
+            125
+          ],
+          "ocrText": "EMERALD ...ole Cashews"
+        }
+      ],
+      "notes": "Package is partially obscured, size information is not visible."
+    },
+    {
+      "product_key": "Hershey's Syrup 709 mL",
+      "brand": "Hershey's",
+      "product_name": "Syrup",
+      "variant": "Chocolate",
+      "size_amount": 709,
+      "size_unit": "mL",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 532,
+      "estimated_remaining_unit": "mL",
+      "estimated_remaining_percent": 0.75,
+      "present_confidence": 0.95,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.7,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            280,
+            110,
+            380,
+            245
+          ],
+          "ocrText": ""
+        }
+      ],
+      "notes": "Size estimated based on standard 24 fl oz bottle."
+    },
+    {
+      "product_key": "Hunt's Canned Tomatoes 411 g x2",
+      "brand": "Hunt's",
+      "product_name": "Canned Tomatoes",
+      "variant": null,
+      "size_amount": 411,
+      "size_unit": "g",
+      "package_count": 2,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": 411,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            770,
+            170,
+            880,
+            430
+          ],
+          "ocrText": "Hunt's"
+        }
+      ],
+      "notes": "Located on bottom shelf, variant is not visible. Size estimated from standard 14.5 oz can."
+    },
+    {
+      "product_key": "Hunt's Tomatoes 411 g",
+      "brand": "Hunt's",
+      "product_name": "Tomatoes",
+      "variant": "Petite Diced",
+      "size_amount": 411,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": 411,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.98,
+      "identity_confidence": 0.98,
+      "volume_confidence": 0.95,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            505,
+            250,
+            615,
+            345
+          ],
+          "ocrText": "Hunt's Peti... Diced"
+        }
+      ],
+      "notes": "Size estimated from standard 14.5 oz can."
+    },
+    {
+      "product_key": "Kraft Stove Top Stuffing Mix 170 g",
+      "brand": "Kraft",
+      "product_name": "Stove Top Stuffing Mix",
+      "variant": null,
+      "size_amount": 170,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": 170,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.95,
+      "identity_confidence": 0.95,
+      "volume_confidence": 0.95,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            770,
+            440,
+            900,
+            550
+          ],
+          "ocrText": "Kraft Stove"
+        }
+      ],
+      "notes": "Size estimated based on standard 6 oz box."
+    },
+    {
+      "product_key": "Lipton Recipe Secrets Soup & Dip Mix 57 g",
+      "brand": "Lipton",
+      "product_name": "Recipe Secrets Soup & Dip Mix",
+      "variant": "Onion",
+      "size_amount": 57,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": 28,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.5,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.4,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            660,
+            245,
+            790,
+            415
+          ],
+          "ocrText": "Onion"
+        }
+      ],
+      "notes": "Box is open and damaged. Size estimated based on standard 2 oz box."
+    },
+    {
+      "product_key": "Organic Sauce",
+      "brand": null,
+      "product_name": "Organic Sauce",
+      "variant": "Tomato",
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.6,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            0,
+            280,
+            120,
+            470
+          ],
+          "ocrText": "Organic Sauce"
+        }
+      ],
+      "notes": "Brand is not clearly visible."
+    },
+    {
+      "product_key": "Peanut Butter",
+      "brand": null,
+      "product_name": "Peanut Butter",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.8,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.6,
+      "volume_confidence": 0.6,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            445,
+            170,
+            550,
+            245
+          ],
+          "ocrText": ""
+        }
+      ],
+      "notes": "Blue-lidded jar, brand is obscured."
+    },
+    {
+      "product_key": "Peanut Butter / Spread x3",
+      "brand": null,
+      "product_name": "Peanut Butter / Spread",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 3,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.85,
+      "identity_confidence": 0.4,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            770,
+            550,
+            960,
+            700
+          ],
+          "ocrText": ""
+        }
+      ],
+      "notes": "Located on bottom shelf, brown lids. Identity is uncertain."
+    },
+    {
+      "product_key": "Pecans",
+      "brand": null,
+      "product_name": "Pecans",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "baking",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.6,
+      "volume_confidence": 0.7,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            870,
+            870,
+            1000,
+            1000
+          ],
+          "ocrText": "Pecans"
+        }
+      ],
+      "notes": "Partially visible bag on bottom shelf."
+    },
+    {
+      "product_key": "Progresso French Onion Soup 524 g",
+      "brand": "Progresso",
+      "product_name": "French Onion Soup",
+      "variant": "Distinctive Recipe",
+      "size_amount": 524,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": 524,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.98,
+      "identity_confidence": 0.98,
+      "volume_confidence": 0.95,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            280,
+            485,
+            400,
+            640
+          ],
+          "ocrText": "PROGRESSO French Onion"
+        }
+      ],
+      "notes": "Size estimated from standard 18.5 oz can."
+    },
+    {
+      "product_key": "Progresso Roasted Chicken Noodle Soup 539 g",
+      "brand": "Progresso",
+      "product_name": "Roasted Chicken Noodle Soup",
+      "variant": "Traditional",
+      "size_amount": 539,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": 539,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.98,
+      "identity_confidence": 0.98,
+      "volume_confidence": 0.95,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            580,
+            490,
+            680,
+            640
+          ],
+          "ocrText": "PROGRESSO Traditional Roasted Chicken Noodle"
+        }
+      ],
+      "notes": "Size estimated from standard 19 oz can."
+    },
+    {
+      "product_key": "Salad Dressing x2",
+      "brand": null,
+      "product_name": "Salad Dressing",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 2,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.7,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.4,
+      "volume_confidence": 0.5,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            0,
+            60,
+            120,
+            245
+          ],
+          "ocrText": ""
+        }
+      ],
+      "notes": "Two bottles on top shelf, labels are unreadable."
+    },
+    {
+      "product_key": "Spiced Cider",
+      "brand": null,
+      "product_name": "Spiced Cider",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "beverage",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            790,
+            500,
+            915,
+            680
+          ],
+          "ocrText": "SPICED CIDER"
+        }
+      ],
+      "notes": "Brand name on blue box is obscured."
+    },
+    {
+      "product_key": "Swanson Beef Broth 429 mL",
+      "brand": "Swanson",
+      "product_name": "Beef Broth",
+      "variant": null,
+      "size_amount": 429,
+      "size_unit": "mL",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 429,
+      "estimated_remaining_unit": "mL",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.95,
+      "identity_confidence": 0.95,
+      "volume_confidence": 0.95,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            660,
+            280,
+            745,
+            415
+          ],
+          "ocrText": "Swanson Beef Broth"
+        }
+      ],
+      "notes": "Size estimated based on standard 14.5 fl oz can."
+    },
+    {
+      "product_key": "Uncle Ben's Ready Rice 249 g",
+      "brand": "Uncle Ben's",
+      "product_name": "Ready Rice",
+      "variant": null,
+      "size_amount": 249,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": 249,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.95,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            20,
+            820,
+            120,
+            930
+          ],
+          "ocrText": "Uncle Ben's"
+        }
+      ],
+      "notes": "Identity inferred from packaging style. Size estimated based on standard 8.8 oz cup."
+    },
+    {
+      "product_key": "Wolf Brand Chili 425 g",
+      "brand": "Wolf Brand",
+      "product_name": "Chili",
+      "variant": "No Beans",
+      "size_amount": 425,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": 425,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.98,
+      "identity_confidence": 0.98,
+      "volume_confidence": 0.95,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            495,
+            470,
+            585,
+            640
+          ],
+          "ocrText": "WOLF BRAND CHILI NO BEANS"
+        }
+      ],
+      "notes": "Size estimated from standard 15 oz can."
+    }
+  ],
+  "warnings": [
+    "Many items are partially or fully obscured, leading to lower confidence and inability to identify brand, product, or size for several items.",
+    "The bottom shelf is mostly obscured, inventory for that area is likely incomplete.",
+    "Item 1: Category 'Sauces & Toppings' is not supported; using 'other'.",
+    "Item 1: Size unit missing; set to null.",
+    "Item 8: Category 'Soups & Broths' is not supported; using 'other'.",
+    "Item 9: Size unit missing; set to null.",
+    "Item 10: Category 'Sauces & Toppings' is not supported; using 'other'.",
+    "Item 15: Category 'Sauces & Toppings' is not supported; using 'other'.",
+    "Item 15: Size unit missing; set to null.",
+    "Item 16: Category 'Spreads' is not supported; using 'other'.",
+    "Item 16: Size unit missing; set to null.",
+    "Item 17: Category 'Spreads' is not supported; using 'other'.",
+    "Item 17: Size unit missing; set to null.",
+    "Item 18: Size unit missing; set to null.",
+    "Item 21: Category 'Sauces & Toppings' is not supported; using 'other'.",
+    "Item 21: Size unit missing; set to null.",
+    "Item 22: Size unit missing; set to null.",
+    "Item 23: Category 'Soups & Broths' is not supported; using 'other'.",
+    "Gemini succeeded after retrying models. Previous attempts: gemini-2.5-flash-lite: Invalid JSON payload from Gemini.."
+  ]
+}

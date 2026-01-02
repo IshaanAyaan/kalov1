@@ -1,0 +1,36 @@
+{
+  "session_id": "a2f7c86b-efa7-48fc-8634-a3e71356fdb0",
+  "captured_at": "2025-10-29T05:09:16.697Z",
+  "low_threshold_percent": 0.25,
+  "items": [
+    {
+      "product_key": "sample-item-1",
+      "brand": null,
+      "product_name": "Captured item 1",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.5,
+      "present_confidence": 0.4,
+      "identity_confidence": 0.35,
+      "volume_confidence": 0.3,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": null,
+          "ocrText": null
+        }
+      ],
+      "notes": "Generated locally because AI processing was unavailable."
+    }
+  ],
+  "warnings": [
+    "Fallback snapshot generated locally.",
+    "Missing GEMINI_API_KEY environment variable."
+  ]
+}

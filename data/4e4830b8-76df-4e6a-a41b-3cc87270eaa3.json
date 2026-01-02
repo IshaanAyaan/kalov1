@@ -1,0 +1,350 @@
+{
+  "session_id": "4e4830b8-76df-4e6a-a41b-3cc87270eaa3",
+  "captured_at": "2025-10-29T16:32:02.710Z",
+  "low_threshold_percent": 25,
+  "items": [
+    {
+      "product_key": "Campbell's Classic Tomato Noodle 305 g",
+      "brand": "Campbell's",
+      "product_name": "Classic Tomato Noodle",
+      "variant": null,
+      "size_amount": 305,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            446,
+            513,
+            545,
+            635
+          ],
+          "ocrText": "Campbell's\nCLASSIC\nTOMATO\nNOODLE"
+        },
+        {
+          "imageIndex": 4,
+          "bbox": [
+            447,
+            513,
+            545,
+            635
+          ],
+          "ocrText": "Campbell's\nCLASSIC\nTOMATO\nNOODLE"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Campbell's Cream of Mushroom Soup 305 g",
+      "brand": "Campbell's",
+      "product_name": "Cream of Mushroom Soup",
+      "variant": null,
+      "size_amount": 305,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 2,
+          "bbox": [
+            665,
+            401,
+            732,
+            469
+          ],
+          "ocrText": "Campbell's\nCream of\nMUSHROOM\nSOUP."
+        },
+        {
+          "imageIndex": 5,
+          "bbox": [
+            667,
+            400,
+            732,
+            468
+          ],
+          "ocrText": "Campbell's\nCream of\nMUSHROOM\nSOUP."
+        },
+        {
+          "imageIndex": 6,
+          "bbox": [
+            667,
+            400,
+            732,
+            468
+          ],
+          "ocrText": "Campbell's\nCream of\nMUSHROOM\nSOUP."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Campbell's Old Fashioned Tomato Rice 305 g",
+      "brand": "Campbell's",
+      "product_name": "Old Fashioned Tomato Rice",
+      "variant": null,
+      "size_amount": 305,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 2,
+          "bbox": [
+            507,
+            337,
+            577,
+            403
+          ],
+          "ocrText": "Campbell's\nOLD FASHIONED\nTOMATO RICE"
+        },
+        {
+          "imageIndex": 5,
+          "bbox": [
+            508,
+            337,
+            577,
+            403
+          ],
+          "ocrText": "Campbell's\nOLD FASHIONED\nTOMATO RICE"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Hunt's Petite Diced Tomatoes 411 g",
+      "brand": "Hunt's",
+      "product_name": "Petite Diced Tomatoes",
+      "variant": null,
+      "size_amount": 411,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 2,
+          "bbox": [
+            451,
+            265,
+            509,
+            330
+          ],
+          "ocrText": "Hunt's\nPetite\nDiced\nTomatoes"
+        },
+        {
+          "imageIndex": 5,
+          "bbox": [
+            451,
+            264,
+            509,
+            331
+          ],
+          "ocrText": "Hunt's\nPetite\nDiced\nTomatoes"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Progresso Broth Beef Broth 444 mL",
+      "brand": "Progresso",
+      "product_name": "Broth Beef Broth",
+      "variant": null,
+      "size_amount": 444,
+      "size_unit": "mL",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            667,
+            665,
+            735,
+            735
+          ],
+          "ocrText": "SWANSON\nBeef\nBroth\n444 mL"
+        },
+        {
+          "imageIndex": 3,
+          "bbox": [
+            667,
+            665,
+            734,
+            735
+          ],
+          "ocrText": "SWANSON\nBeef\nBroth\n444 mL"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Progresso Distinctive Broth French Onion 305 g",
+      "brand": "Progresso",
+      "product_name": "Distinctive Broth French Onion",
+      "variant": null,
+      "size_amount": 305,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            477,
+            484,
+            538,
+            554
+          ],
+          "ocrText": "PROGRESSQ\nDISTINCTIVE BROTH\nFrench Onion"
+        },
+        {
+          "imageIndex": 2,
+          "bbox": [
+            477,
+            484,
+            538,
+            554
+          ],
+          "ocrText": "PROGRESSQ\nDISTINCTIVE BROTH\nFrench Onion"
+        },
+        {
+          "imageIndex": 5,
+          "bbox": [
+            477,
+            484,
+            538,
+            553
+          ],
+          "ocrText": "PROGRESSQ\nDISTINCTIVE BROTH\nFrench Onion"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Progresso Traditional Roasted Chicken Broth 305 g",
+      "brand": "Progresso",
+      "product_name": "Traditional Roasted Chicken Broth",
+      "variant": null,
+      "size_amount": 305,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 5,
+          "bbox": [
+            548,
+            546,
+            602,
+            607
+          ],
+          "ocrText": "PROGRESSO\nTRADITIONAL\nRoasted Chicken Broth"
+        },
+        {
+          "imageIndex": 6,
+          "bbox": [
+            547,
+            545,
+            602,
+            606
+          ],
+          "ocrText": "PROGRESSO\nTRADITIONAL\nRoasted Chicken Broth"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Wolf Brand Chili No Beans 305 g",
+      "brand": "Wolf Brand",
+      "product_name": "Chili",
+      "variant": "No Beans",
+      "size_amount": 305,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 5,
+          "bbox": [
+            492,
+            460,
+            549,
+            527
+          ],
+          "ocrText": "WOLF\nBRAND\nCHILI\nNO BEANS"
+        },
+        {
+          "imageIndex": 6,
+          "bbox": [
+            492,
+            460,
+            549,
+            527
+          ],
+          "ocrText": "WOLF\nBRAND\nCHILI\nNO BEANS"
+        }
+      ],
+      "notes": null
+    }
+  ],
+  "warnings": [
+    "Item 4: Category 'Canned Tomatoes' is not supported; using 'other'."
+  ]
+}

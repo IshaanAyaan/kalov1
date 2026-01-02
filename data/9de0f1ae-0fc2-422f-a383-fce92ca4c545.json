@@ -1,0 +1,143 @@
+{
+  "session_id": "9de0f1ae-0fc2-422f-a383-fce92ca4c545",
+  "captured_at": "2025-10-30T21:43:08.755Z",
+  "low_threshold_percent": 10,
+  "items": [
+    {
+      "product_key": "Kirkland Signature Cashews 48 oz",
+      "brand": "Kirkland Signature",
+      "product_name": "Cashews",
+      "variant": null,
+      "size_amount": 1361,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.8,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            385,
+            26,
+            837,
+            480
+          ],
+          "ocrText": "Nutrition Facts\nServing Size 3 Tbsp (30g)\nServings Per Container About 38\nAmount Per Serving\nCalories 180\nCalories from Fat 120\n% Daily Value\nTotal Fat 14g\n7%\nSaturated Fat 3g\n14%\n+Trans Fat Og\nCholesterol Omg\n0%\nSodium 125mg\n5%\nTotal Carbohydrate 9g\n3%\nDietary Fiber 2g\n8%\nSugars 1g\nProtein 5g\nVitamin A 0% Vitamin C 0%\nCalcium 0% Iron 6%\nCalories 2.000\n"
+        },
+        {
+          "imageIndex": 3,
+          "bbox": [
+            681,
+            166,
+            968,
+            334
+          ],
+          "ocrText": "KIRK\nALLERGY INFO:\nPeanuts and tree nuts\nother tree nuts.\nprocessed in a facility that also\nContains with peanuts, cashews, and\nDoes not contain wheat, Gluten-free.\nProduct of India\nand/or Vietnam\nITEM 12345\n"
+        }
+      ],
+      "notes": "Oz will be converted to grams."
+    },
+    {
+      "product_key": "Mung Beans 700 count",
+      "brand": null,
+      "product_name": "Mung Beans",
+      "variant": null,
+      "size_amount": 700,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.95,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            301,
+            346,
+            482,
+            718
+          ],
+          "ocrText": ""
+        }
+      ],
+      "notes": "Generic brand, split mung beans."
+    },
+    {
+      "product_key": "Pistachios 48 oz",
+      "brand": null,
+      "product_name": "Pistachios",
+      "variant": null,
+      "size_amount": 1361,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.7,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            669,
+            41,
+            908,
+            334
+          ],
+          "ocrText": ""
+        }
+      ],
+      "notes": "Oz will be converted to grams."
+    },
+    {
+      "product_key": "Split Peas 500g",
+      "brand": null,
+      "product_name": "Split Peas",
+      "variant": null,
+      "size_amount": 500,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.8,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            402,
+            41,
+            625,
+            127
+          ],
+          "ocrText": ""
+        }
+      ],
+      "notes": "Green split peas. Size estimated from container."
+    }
+  ],
+  "warnings": [
+    "Item 1: Category 'nuts' is not supported; using 'other'.",
+    "Item 2: Category 'beans' is not supported; using 'other'.",
+    "Item 3: Category 'nuts' is not supported; using 'other'.",
+    "Item 4: Category 'legumes' is not supported; using 'other'."
+  ]
+}

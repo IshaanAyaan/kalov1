@@ -1,0 +1,248 @@
+{
+  "session_id": "e3897960-1487-44e9-a4b0-1519b4c4967c",
+  "captured_at": "2025-10-29T15:35:55.158Z",
+  "low_threshold_percent": 0.3,
+  "items": [
+    {
+      "product_key": "General Mills Cheerios 30 oz",
+      "brand": "General Mills",
+      "product_name": "Cheerios",
+      "variant": null,
+      "size_amount": 850,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            553,
+            737,
+            635,
+            800
+          ],
+          "ocrText": "Cheerios"
+        }
+      ],
+      "notes": "Size converted from oz to g."
+    },
+    {
+      "product_key": "Kellogg's Frosted Flakes 10.5 oz",
+      "brand": "Kellogg's",
+      "product_name": "Frosted Flakes",
+      "variant": null,
+      "size_amount": 298,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            641,
+            738,
+            720,
+            800
+          ],
+          "ocrText": "FROSTED"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            658,
+            798,
+            700,
+            817
+          ],
+          "ocrText": "FLAKES"
+        }
+      ],
+      "notes": "Size converted from oz to g."
+    },
+    {
+      "product_key": "Post Honey Bunches of Oats 13 oz",
+      "brand": "Post",
+      "product_name": "Honey Bunches of Oats",
+      "variant": null,
+      "size_amount": 368,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            733,
+            739,
+            800,
+            802
+          ],
+          "ocrText": "Honey Bunches"
+        }
+      ],
+      "notes": "Size converted from oz to g."
+    },
+    {
+      "product_key": "Unknown Brand Canned Goods 15 oz",
+      "brand": null,
+      "product_name": "Canned Goods",
+      "variant": null,
+      "size_amount": 425,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.7,
+      "identity_confidence": 0.6,
+      "volume_confidence": 0.7,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            202,
+            752,
+            250,
+            785
+          ],
+          "ocrText": "TOMATO"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            175,
+            837,
+            225,
+            857
+          ],
+          "ocrText": "PEAS"
+        }
+      ],
+      "notes": "Multiple cans, brand and specific product unknown. Size assumed from typical canned goods."
+    },
+    {
+      "product_key": "Unknown Brand Pasta 16 oz",
+      "brand": null,
+      "product_name": "Pasta",
+      "variant": null,
+      "size_amount": 454,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.7,
+      "identity_confidence": 0.6,
+      "volume_confidence": 0.7,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            239,
+            632,
+            291,
+            660
+          ],
+          "ocrText": "PASTA"
+        }
+      ],
+      "notes": "Multiple boxes, brand and specific type of pasta unknown. Size assumed."
+    },
+    {
+      "product_key": "Unknown Brand Snacks 6 oz",
+      "brand": null,
+      "product_name": "Snacks",
+      "variant": null,
+      "size_amount": 170,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "snack",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.7,
+      "identity_confidence": 0.6,
+      "volume_confidence": 0.7,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            455,
+            535,
+            510,
+            563
+          ],
+          "ocrText": "SNACKS"
+        }
+      ],
+      "notes": "Multiple packages, brand and specific snack type unknown. Size assumed."
+    },
+    {
+      "product_key": "Unknown Brand Water Bottles 16.9 fl oz",
+      "brand": null,
+      "product_name": "Water Bottles",
+      "variant": null,
+      "size_amount": 500,
+      "size_unit": "mL",
+      "package_count": 1,
+      "barcode": null,
+      "category": "beverage",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.7,
+      "identity_confidence": 0.6,
+      "volume_confidence": 0.7,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            818,
+            739,
+            858,
+            757
+          ],
+          "ocrText": "WATER"
+        }
+      ],
+      "notes": "Multiple bottles, brand unknown. Size converted from fl oz to mL."
+    }
+  ],
+  "warnings": [
+    "Could not identify brand for several items.",
+    "Could not determine specific product names for several items.",
+    "Could not determine package count for most items.",
+    "Could not determine size for some items.",
+    "Could not determine barcode for any item.",
+    "Could not determine estimated remaining amount for any item.",
+    "Could not determine estimated remaining unit for any item.",
+    "Could not determine estimated remaining percent for any item.",
+    "Item 5: Category 'pantry staples' is not supported; using 'other'."
+  ]
+}

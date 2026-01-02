@@ -1,0 +1,36 @@
+{
+  "session_id": "1650afa3-c5ef-4a35-91b5-5124b5adb3be",
+  "captured_at": "2025-10-29T16:14:52.890Z",
+  "low_threshold_percent": 0.25,
+  "items": [
+    {
+      "product_key": "sample-item-1",
+      "brand": null,
+      "product_name": "Captured item 1",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.5,
+      "present_confidence": 0.4,
+      "identity_confidence": 0.35,
+      "volume_confidence": 0.3,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": null,
+          "ocrText": null
+        }
+      ],
+      "notes": "Generated locally because AI processing was unavailable."
+    }
+  ],
+  "warnings": [
+    "Fallback snapshot generated locally.",
+    "Gemini request failed: Tried models gemini-2.0-flash-lite: [\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"string\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"session_id\"\n    ],\n    \"message\": \"Required\"\n  },\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"string\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"captured_at\"\n    ],\n    \"message\": \"Required\"\n  },\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"array\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"items\"\n    ],\n    \"message\": \"Required\"\n  }\n]"
+  ]
+}

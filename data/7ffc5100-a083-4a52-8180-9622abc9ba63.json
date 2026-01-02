@@ -1,0 +1,378 @@
+{
+  "session_id": "7ffc5100-a083-4a52-8180-9622abc9ba63",
+  "captured_at": "2025-10-29T21:37:47.192Z",
+  "low_threshold_percent": 25,
+  "items": [
+    {
+      "product_key": "Campbell's Cream of Mushroom Soup 305 g",
+      "brand": "Campbell's",
+      "product_name": "Cream of Mushroom Soup",
+      "variant": null,
+      "size_amount": 305,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 1,
+      "present_confidence": 1,
+      "identity_confidence": 1,
+      "volume_confidence": 1,
+      "images_evidence": [
+        {
+          "imageIndex": 1,
+          "bbox": [
+            420,
+            644,
+            494,
+            756
+          ],
+          "ocrText": "Campbells\nCream of\nMushroom\nSOUP."
+        },
+        {
+          "imageIndex": 2,
+          "bbox": [
+            413,
+            637,
+            484,
+            746
+          ],
+          "ocrText": "Campbells\nCream of\nMushroom\nSOUP."
+        },
+        {
+          "imageIndex": 6,
+          "bbox": [
+            408,
+            630,
+            484,
+            745
+          ],
+          "ocrText": "Campbells\nCream of\nMushroom\nSOUP."
+        },
+        {
+          "imageIndex": 7,
+          "bbox": [
+            397,
+            638,
+            467,
+            750
+          ],
+          "ocrText": "Campbells\nCream of\nMushroom\nSOUP."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Campbell's Old Fashioned Tomato Rice 305 g",
+      "brand": "Campbell's",
+      "product_name": "Old Fashioned Tomato Rice",
+      "variant": null,
+      "size_amount": 305,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 1,
+      "present_confidence": 1,
+      "identity_confidence": 1,
+      "volume_confidence": 1,
+      "images_evidence": [
+        {
+          "imageIndex": 1,
+          "bbox": [
+            329,
+            329,
+            398,
+            438
+          ],
+          "ocrText": "Campbells\nOLD FASHIONED\nTOMATO RICE"
+        },
+        {
+          "imageIndex": 2,
+          "bbox": [
+            325,
+            325,
+            395,
+            437
+          ],
+          "ocrText": "Campbells\nOLD FASHIONED\nTOMATO RICE"
+        },
+        {
+          "imageIndex": 5,
+          "bbox": [
+            325,
+            325,
+            396,
+            435
+          ],
+          "ocrText": "Campbells\nOLD FASHIONED\nTOMATO RICE"
+        },
+        {
+          "imageIndex": 6,
+          "bbox": [
+            315,
+            316,
+            388,
+            431
+          ],
+          "ocrText": "Campbells\nOLD FASHIONED\nTOMATO RICE"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Campbell's Tomato Noodle 305 g",
+      "brand": "Campbell's",
+      "product_name": "Tomato Noodle",
+      "variant": null,
+      "size_amount": 305,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 1,
+      "present_confidence": 1,
+      "identity_confidence": 1,
+      "volume_confidence": 1,
+      "images_evidence": [
+        {
+          "imageIndex": 1,
+          "bbox": [
+            60,
+            553,
+            130,
+            659
+          ],
+          "ocrText": "Campbells\nCLASSICS\nTOMATO\nNOODLE"
+        },
+        {
+          "imageIndex": 5,
+          "bbox": [
+            57,
+            549,
+            128,
+            656
+          ],
+          "ocrText": "Campbells\nCLASSICS\nTOMATO\nNOODLE"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Hunt's Petite Diced Tomatoes 411 g",
+      "brand": "Hunt's",
+      "product_name": "Petite Diced Tomatoes",
+      "variant": null,
+      "size_amount": 411,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 1,
+      "present_confidence": 1,
+      "identity_confidence": 1,
+      "volume_confidence": 1,
+      "images_evidence": [
+        {
+          "imageIndex": 1,
+          "bbox": [
+            249,
+            250,
+            319,
+            358
+          ],
+          "ocrText": "Hunt's\nPetite\nDiced\nTomatoes"
+        },
+        {
+          "imageIndex": 2,
+          "bbox": [
+            244,
+            244,
+            316,
+            356
+          ],
+          "ocrText": "Hunt's\nPetite\nDiced\nTomatoes"
+        },
+        {
+          "imageIndex": 5,
+          "bbox": [
+            246,
+            246,
+            317,
+            355
+          ],
+          "ocrText": "Hunt's\nPetite\nDiced\nTomatoes"
+        },
+        {
+          "imageIndex": 6,
+          "bbox": [
+            236,
+            237,
+            306,
+            351
+          ],
+          "ocrText": "Hunt's\nPetite\nDiced\nTomatoes"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Progresso French Onion Soup 311 g",
+      "brand": "Progresso",
+      "product_name": "French Onion Soup",
+      "variant": "Distinctive Rich",
+      "size_amount": 311,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 1,
+      "present_confidence": 1,
+      "identity_confidence": 1,
+      "volume_confidence": 1,
+      "images_evidence": [
+        {
+          "imageIndex": 2,
+          "bbox": [
+            462,
+            476,
+            530,
+            583
+          ],
+          "ocrText": "PROGRESS0\nDISTINCTIVE RIGH\nFrench Onion\nSOUP"
+        },
+        {
+          "imageIndex": 3,
+          "bbox": [
+            456,
+            471,
+            526,
+            582
+          ],
+          "ocrText": "PROGRESS0\nDISTINCTIVE RIGH\nFrench Onion\nSOUP"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Progresso Roasted Chicken Broth 311 g",
+      "brand": "Progresso",
+      "product_name": "Roasted Chicken Broth",
+      "variant": "Traditional",
+      "size_amount": 311,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 1,
+      "present_confidence": 1,
+      "identity_confidence": 1,
+      "volume_confidence": 1,
+      "images_evidence": [
+        {
+          "imageIndex": 6,
+          "bbox": [
+            491,
+            500,
+            561,
+            608
+          ],
+          "ocrText": "PROGRESSO\nTraditional\nRoasted Chicken Broth"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Swansdown Beef Broth 444 mL",
+      "brand": "Swansdown",
+      "product_name": "Beef Broth",
+      "variant": null,
+      "size_amount": 444,
+      "size_unit": "mL",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 1,
+      "present_confidence": 1,
+      "identity_confidence": 1,
+      "volume_confidence": 1,
+      "images_evidence": [
+        {
+          "imageIndex": 3,
+          "bbox": [
+            665,
+            665,
+            738,
+            777
+          ],
+          "ocrText": "Swansdown\nBeef\nBroth\n444mL"
+        },
+        {
+          "imageIndex": 4,
+          "bbox": [
+            659,
+            657,
+            732,
+            771
+          ],
+          "ocrText": "Swansdown\nBeef\nBroth\n444mL"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Wolf Brand Chili No Beans 15 oz",
+      "brand": "Wolf Brand",
+      "product_name": "Chili",
+      "variant": "No Beans",
+      "size_amount": 425,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 1,
+      "present_confidence": 1,
+      "identity_confidence": 1,
+      "volume_confidence": 1,
+      "images_evidence": [
+        {
+          "imageIndex": 2,
+          "bbox": [
+            531,
+            497,
+            602,
+            606
+          ],
+          "ocrText": "WOLF\nBRAND\nCHILI\nNO BEANS\n15 OZ."
+        },
+        {
+          "imageIndex": 6,
+          "bbox": [
+            487,
+            488,
+            559,
+            599
+          ],
+          "ocrText": "WOLF\nBRAND\nCHILI\nNO BEANS\n15 OZ."
+        }
+      ],
+      "notes": null
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,68 @@
+{
+  "session_id": "737c082b-2121-4edc-a35e-f01503b0f15d",
+  "captured_at": "2025-10-29T15:44:18.156Z",
+  "low_threshold_percent": 10,
+  "items": [
+    {
+      "product_key": "Kellogg's Corn Flakes 15oz",
+      "brand": "Kellogg's",
+      "product_name": "Corn Flakes",
+      "variant": null,
+      "size_amount": 425,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.6,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            859,
+            432,
+            946,
+            508
+          ],
+          "ocrText": "15oz"
+        }
+      ],
+      "notes": "Original size in oz converted to g."
+    },
+    {
+      "product_key": "S.Pellegrino Sparkling Natural Mineral Water 1L x3",
+      "brand": "S.Pellegrino",
+      "product_name": "Sparkling Natural Mineral Water",
+      "variant": null,
+      "size_amount": 1,
+      "size_unit": "L",
+      "package_count": 3,
+      "barcode": null,
+      "category": "beverage",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.7,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            738,
+            74,
+            772,
+            115
+          ],
+          "ocrText": "1L"
+        }
+      ],
+      "notes": "Three bottles clearly visible."
+    }
+  ],
+  "warnings": []
+}

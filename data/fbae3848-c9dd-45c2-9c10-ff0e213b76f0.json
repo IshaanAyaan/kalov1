@@ -1,0 +1,350 @@
+{
+  "session_id": "fbae3848-c9dd-45c2-9c10-ff0e213b76f0",
+  "captured_at": "2025-10-29T15:45:33.357Z",
+  "low_threshold_percent": 20,
+  "items": [
+    {
+      "product_key": "Campbell's Classic Tomato Noodle 10.5 oz",
+      "brand": "Campbell's",
+      "product_name": "Classic Tomato Noodle",
+      "variant": null,
+      "size_amount": 10.5,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            771,
+            476,
+            856,
+            728
+          ],
+          "ocrText": "Campbell's\nCLASSICS\nTOMATO\nNOODLE"
+        },
+        {
+          "imageIndex": 4,
+          "bbox": [
+            678,
+            472,
+            754,
+            726
+          ],
+          "ocrText": "Campbell's\nCLASSICS\nTOMATO\nNOODLE"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Campbell's Cream of Mushroom Soup 10.5 oz",
+      "brand": "Campbell's",
+      "product_name": "Cream of Mushroom Soup",
+      "variant": null,
+      "size_amount": 10.5,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 2,
+          "bbox": [
+            652,
+            651,
+            720,
+            821
+          ],
+          "ocrText": "Campbell's\nCream of\nMUSHROOM\nSOUP."
+        },
+        {
+          "imageIndex": 7,
+          "bbox": [
+            652,
+            652,
+            717,
+            821
+          ],
+          "ocrText": "Campbell's\nCream of\nMUSHROOM\nSOUP."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Campbell's Condensed Chicken Noodle Soup 10.5 oz",
+      "brand": "Campbell's",
+      "product_name": "Condensed Chicken Noodle Soup",
+      "variant": null,
+      "size_amount": 10.5,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 1,
+          "bbox": [
+            404,
+            406,
+            471,
+            571
+          ],
+          "ocrText": "Campbells\nCHICKEN NOODLE\nSOUP"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Campbell's Old Fashioned Tomato Rice 10.5 oz",
+      "brand": "Campbell's",
+      "product_name": "Old Fashioned Tomato Rice",
+      "variant": null,
+      "size_amount": 10.5,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 5,
+          "bbox": [
+            333,
+            333,
+            399,
+            480
+          ],
+          "ocrText": "Campbell's\nOLD FASHIONED\nTOMATO RICE"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Hunt's Petite Diced Tomatoes 14.5 oz",
+      "brand": "Hunt's",
+      "product_name": "Petite Diced Tomatoes",
+      "variant": null,
+      "size_amount": 14.5,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 4,
+          "bbox": [
+            243,
+            243,
+            337,
+            377
+          ],
+          "ocrText": "Hunt's\nPetite"
+        },
+        {
+          "imageIndex": 5,
+          "bbox": [
+            244,
+            244,
+            327,
+            375
+          ],
+          "ocrText": "Hunt's\nPetite"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Progresso French Onion Distinctive Recipe 19 oz",
+      "brand": "Progresso",
+      "product_name": "French Onion Distinctive Recipe",
+      "variant": null,
+      "size_amount": 19,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 1,
+          "bbox": [
+            482,
+            479,
+            569,
+            673
+          ],
+          "ocrText": "PROGRESSO\nDISTINCTIVE\nRECIPE\nFRENCH ONION"
+        },
+        {
+          "imageIndex": 2,
+          "bbox": [
+            483,
+            482,
+            566,
+            671
+          ],
+          "ocrText": "PROGRESSO\nDISTINCTIVE\nRECIPE\nFRENCH ONION"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Progresso Traditional Roasted Chicken Rotisserie Flavor 19 oz",
+      "brand": "Progresso",
+      "product_name": "Traditional Roasted Chicken Rotisserie Flavor",
+      "variant": null,
+      "size_amount": 19,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 6,
+          "bbox": [
+            532,
+            532,
+            617,
+            723
+          ],
+          "ocrText": "PROGRESSO\nTRADITIONAL\nChicken Rotisserie Flavor"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Swanson Beef Broth 14.5 oz",
+      "brand": "Swanson",
+      "product_name": "Beef Broth",
+      "variant": null,
+      "size_amount": 14.5,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 2,
+          "bbox": [
+            672,
+            674,
+            745,
+            841
+          ],
+          "ocrText": "Swanson\nBeef\nBroth"
+        },
+        {
+          "imageIndex": 3,
+          "bbox": [
+            672,
+            674,
+            744,
+            838
+          ],
+          "ocrText": "Swanson\nBeef\nBroth"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Wolf Brand Chili No Beans 15 oz",
+      "brand": "Wolf Brand",
+      "product_name": "Chili",
+      "variant": "No Beans",
+      "size_amount": 15,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 5,
+          "bbox": [
+            489,
+            489,
+            571,
+            626
+          ],
+          "ocrText": "WOLF\nBRAND\nCHILI\nNO BEANS"
+        },
+        {
+          "imageIndex": 6,
+          "bbox": [
+            489,
+            489,
+            571,
+            627
+          ],
+          "ocrText": "WOLF\nBRAND\nCHILI\nNO BEANS"
+        }
+      ],
+      "notes": null
+    }
+  ],
+  "warnings": [
+    "Item 1: Size unit 'oz' is not supported; set to null.",
+    "Item 2: Size unit 'oz' is not supported; set to null.",
+    "Item 3: Size unit 'oz' is not supported; set to null.",
+    "Item 4: Size unit 'oz' is not supported; set to null.",
+    "Item 5: Category 'canned vegetables' is not supported; using 'other'.",
+    "Item 5: Size unit 'oz' is not supported; set to null.",
+    "Item 6: Size unit 'oz' is not supported; set to null.",
+    "Item 7: Size unit 'oz' is not supported; set to null.",
+    "Item 8: Size unit 'oz' is not supported; set to null.",
+    "Item 9: Category 'canned chili' is not supported; using 'other'.",
+    "Item 9: Size unit 'oz' is not supported; set to null."
+  ]
+}

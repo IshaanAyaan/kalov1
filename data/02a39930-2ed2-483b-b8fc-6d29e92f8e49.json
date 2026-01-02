@@ -1,0 +1,495 @@
+{
+  "session_id": "02a39930-2ed2-483b-b8fc-6d29e92f8e49",
+  "captured_at": "2025-10-29T15:33:59.196Z",
+  "low_threshold_percent": 10,
+  "items": [
+    {
+      "product_key": "Barilla Spaghetti 16 oz",
+      "brand": "Barilla",
+      "product_name": "Spaghetti",
+      "variant": null,
+      "size_amount": 454,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            240,
+            587,
+            307,
+            649
+          ],
+          "ocrText": "Barilla\nSpaghetti\nNET WT 16 07 (18 250g)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Chef Boyardee Beefaroni 7.75 oz",
+      "brand": "Chef Boyardee",
+      "product_name": "Beefaroni",
+      "variant": null,
+      "size_amount": 220,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.8,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            562,
+            664,
+            620,
+            710
+          ],
+          "ocrText": "Chef\nBoyardee\nBeefaroni"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Chewy Chocolate Chip Granola Bars 1.02 oz",
+      "brand": "Quaker",
+      "product_name": "Chewy Granola Bars",
+      "variant": "Chocolate Chip",
+      "size_amount": 29,
+      "size_unit": "g",
+      "package_count": 6,
+      "barcode": null,
+      "category": "snack",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            566,
+            720,
+            625,
+            764
+          ],
+          "ocrText": "Chewy\nChocolate Chip"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Froot Loops Cereal 10.1 oz",
+      "brand": "Kellogg's",
+      "product_name": "Froot Loops Cereal",
+      "variant": null,
+      "size_amount": 286,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            262,
+            368,
+            314,
+            403
+          ],
+          "ocrText": "Froot Loops"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Kashi GO Peanut Butter Crunch Cereal 13.1 oz",
+      "brand": "Kashi",
+      "product_name": "GO Peanut Butter Crunch Cereal",
+      "variant": null,
+      "size_amount": 371,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            407,
+            667,
+            461,
+            711
+          ],
+          "ocrText": "Kashi GO\nPeanut Butter Crunch"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "M&M's Milk Chocolate 1.69 oz",
+      "brand": "M&M's",
+      "product_name": "Milk Chocolate",
+      "variant": null,
+      "size_amount": 48,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            605,
+            617,
+            647,
+            655
+          ],
+          "ocrText": "M&M's"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Ocean Spray Cranberry Juice Cocktail 10 oz",
+      "brand": "Ocean Spray",
+      "product_name": "Cranberry Juice Cocktail",
+      "variant": null,
+      "size_amount": 296,
+      "size_unit": "mL",
+      "package_count": 1,
+      "barcode": null,
+      "category": "beverage",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": "mL",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            153,
+            421,
+            196,
+            442
+          ],
+          "ocrText": "10 FL. OZ."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Old El Paso Stand 'n Stuff Taco Shells 12 count",
+      "brand": "Old El Paso",
+      "product_name": "Stand 'n Stuff Taco Shells",
+      "variant": null,
+      "size_amount": 12,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": "count",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            482,
+            284,
+            519,
+            309
+          ],
+          "ocrText": "OLD EL PASO"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Pepperidge Farm Goldfish Crackers 6 oz",
+      "brand": "Pepperidge Farm",
+      "product_name": "Goldfish Crackers",
+      "variant": null,
+      "size_amount": 170,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "snack",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            307,
+            309,
+            347,
+            334
+          ],
+          "ocrText": "Goldfish"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Post Honey Bunches of Oats Cereal 18 oz",
+      "brand": "Post",
+      "product_name": "Honey Bunches of Oats Cereal",
+      "variant": null,
+      "size_amount": 510,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            454,
+            665,
+            482,
+            693
+          ],
+          "ocrText": "Honey Bunches of Oats"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Progresso Lentil Soup 19 oz",
+      "brand": "Progresso",
+      "product_name": "Lentil Soup",
+      "variant": null,
+      "size_amount": 561,
+      "size_unit": "mL",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": "mL",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            468,
+            228,
+            501,
+            252
+          ],
+          "ocrText": "Progresso"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Quaker Oats Oatmeal 18 oz",
+      "brand": "Quaker",
+      "product_name": "Oatmeal",
+      "variant": null,
+      "size_amount": 510,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            298,
+            190,
+            334,
+            214
+          ],
+          "ocrText": "Quaker"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Ronzoni Lasagna 16 oz",
+      "brand": "Ronzoni",
+      "product_name": "Lasagna",
+      "variant": null,
+      "size_amount": 454,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            567,
+            171,
+            601,
+            192
+          ],
+          "ocrText": "Ronzoni"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Snyder's of Hanover Pretzel Sticks 10 oz",
+      "brand": "Snyder's of Hanover",
+      "product_name": "Pretzel Sticks",
+      "variant": null,
+      "size_amount": 283,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "snack",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            551,
+            246,
+            597,
+            265
+          ],
+          "ocrText": "Snyder's"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Tropicana Orange Juice 14 oz",
+      "brand": "Tropicana",
+      "product_name": "Orange Juice",
+      "variant": null,
+      "size_amount": 414,
+      "size_unit": "mL",
+      "package_count": 1,
+      "barcode": null,
+      "category": "beverage",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": "mL",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            705,
+            159,
+            741,
+            180
+          ],
+          "ocrText": "Tropicana"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Wheat Thins Original Crackers 16 oz",
+      "brand": "Wheat Thins",
+      "product_name": "Original Crackers",
+      "variant": null,
+      "size_amount": 454,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "snack",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            393,
+            605,
+            425,
+            632
+          ],
+          "ocrText": "Wheat Thins"
+        }
+      ],
+      "notes": null
+    }
+  ],
+  "warnings": [
+    "Item 1: Category 'Pasta' is not supported; using 'other'.",
+    "Item 2: Category 'Canned Pasta' is not supported; using 'other'.",
+    "Item 6: Category 'Candy' is not supported; using 'other'.",
+    "Item 8: Category 'Mexican Food' is not supported; using 'other'.",
+    "Item 11: Category 'Canned Soup' is not supported; using 'other'.",
+    "Item 13: Category 'Pasta' is not supported; using 'other'."
+  ]
+}

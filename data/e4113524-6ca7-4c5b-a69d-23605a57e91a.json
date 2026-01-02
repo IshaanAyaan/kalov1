@@ -1,0 +1,255 @@
+{
+  "session_id": "e4113524-6ca7-4c5b-a69d-23605a57e91a",
+  "captured_at": "2025-10-30T21:49:48.433Z",
+  "low_threshold_percent": 20,
+  "items": [
+    {
+      "product_key": "Kirkland Signature Pistachios 100 count",
+      "brand": "Kirkland Signature",
+      "product_name": "Pistachios",
+      "variant": null,
+      "size_amount": 100,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 100,
+      "estimated_remaining_unit": "count",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 1,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            39,
+            24,
+            204,
+            243
+          ],
+          "ocrText": "Kirkland\nSignature\nNutrition Facts\nServing Size 1 oz (28g)\nServings Per Container About 22\nAmount Per Serving\nCalories 160"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Nature Valley Granola Bites 12 oz",
+      "brand": "Nature Valley",
+      "product_name": "Granola Bites",
+      "variant": null,
+      "size_amount": 340,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "snack",
+      "estimated_remaining_amount": 10,
+      "estimated_remaining_unit": "oz",
+      "estimated_remaining_percent": 0.83,
+      "present_confidence": 0.7,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.7,
+      "images_evidence": [
+        {
+          "imageIndex": 11,
+          "bbox": [
+            0,
+            964,
+            138,
+            998
+          ],
+          "ocrText": "MADE WITH REAL FRUIT\nNATURE VALLEY"
+        }
+      ],
+      "notes": "Converted 12 oz to g"
+    },
+    {
+      "product_key": "Ruchi Rice 5kg",
+      "brand": "Ruchi",
+      "product_name": "Rice",
+      "variant": null,
+      "size_amount": 5,
+      "size_unit": "kg",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": 4,
+      "estimated_remaining_unit": "kg",
+      "estimated_remaining_percent": 0.8,
+      "present_confidence": 1,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 8,
+          "bbox": [
+            706,
+            723,
+            823,
+            797
+          ],
+          "ocrText": "RICHI"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Unbranded Almonds 100 count",
+      "brand": null,
+      "product_name": "Almonds",
+      "variant": null,
+      "size_amount": 100,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 100,
+      "estimated_remaining_unit": "count",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 4,
+          "bbox": [
+            738,
+            741,
+            868,
+            830
+          ],
+          "ocrText": "Almonds"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Unbranded Chickpeas 100 count",
+      "brand": null,
+      "product_name": "Chickpeas",
+      "variant": null,
+      "size_amount": 100,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 100,
+      "estimated_remaining_unit": "count",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 5,
+          "bbox": [
+            793,
+            280,
+            906,
+            341
+          ],
+          "ocrText": "Chickpeas"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Unbranded Lentils 100 count",
+      "brand": null,
+      "product_name": "Lentils",
+      "variant": null,
+      "size_amount": 100,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 100,
+      "estimated_remaining_unit": "count",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 10,
+          "bbox": [
+            541,
+            542,
+            700,
+            676
+          ],
+          "ocrText": "Lentils"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Unbranded Sugar 100 count",
+      "brand": null,
+      "product_name": "Sugar",
+      "variant": null,
+      "size_amount": 100,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "baking",
+      "estimated_remaining_amount": 100,
+      "estimated_remaining_unit": "count",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 3,
+          "bbox": [
+            493,
+            485,
+            592,
+            614
+          ],
+          "ocrText": "Sugar"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Unbranded Yellow Lentils 100 count",
+      "brand": null,
+      "product_name": "Yellow Lentils",
+      "variant": null,
+      "size_amount": 100,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": 100,
+      "estimated_remaining_unit": "count",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 5,
+          "bbox": [
+            238,
+            273,
+            411,
+            336
+          ],
+          "ocrText": "Yellow Lentils"
+        }
+      ],
+      "notes": null
+    }
+  ],
+  "warnings": [
+    "The item Nature Valley Granola Bites 12 oz has a size_unit of oz, which is not a standard unit and has been converted to g. The estimated_remaining_amount may be inaccurate.",
+    "Item 1: Category 'nuts' is not supported; using 'other'.",
+    "Item 4: Category 'nuts' is not supported; using 'other'.",
+    "Item 5: Category 'legumes' is not supported; using 'other'.",
+    "Item 6: Category 'legumes' is not supported; using 'other'.",
+    "Item 8: Category 'legumes' is not supported; using 'other'."
+  ]
+}

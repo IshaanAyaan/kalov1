@@ -1,0 +1,36 @@
+{
+  "session_id": "2f3e5a38-d044-4a73-b255-181a7ea4658f",
+  "captured_at": "2025-10-29T05:19:00.964Z",
+  "low_threshold_percent": 0.25,
+  "items": [
+    {
+      "product_key": "sample-item-1",
+      "brand": null,
+      "product_name": "Captured item 1",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.5,
+      "present_confidence": 0.4,
+      "identity_confidence": 0.35,
+      "volume_confidence": 0.3,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": null,
+          "ocrText": null
+        }
+      ],
+      "notes": "Generated locally because AI processing was unavailable."
+    }
+  ],
+  "warnings": [
+    "Fallback snapshot generated locally.",
+    "Missing Gemini API key. Set one of: GEMINI_API_KEY, GOOGLE_API_KEY, GOOGLE_GENAI_API_KEY, GENAI_API_KEY, API_KEY."
+  ]
+}

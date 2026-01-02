@@ -1,0 +1,278 @@
+{
+  "session_id": "a2e54d9b-3f91-4335-9c45-021a9b6ab03d",
+  "captured_at": "2025-10-29T21:41:49.745Z",
+  "low_threshold_percent": 10,
+  "items": [
+    {
+      "product_key": "Campbell's Chicken Broth 10.5 oz",
+      "brand": "Campbell's",
+      "product_name": "Chicken Broth",
+      "variant": null,
+      "size_amount": 298,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": 10.5,
+      "estimated_remaining_unit": "oz",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 1,
+          "bbox": [
+            263,
+            361,
+            319,
+            473
+          ],
+          "ocrText": "Campbell's\nChicken\nBROTH"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Campbell's Cream of Mushroom Soup 10.5 oz",
+      "brand": "Campbell's",
+      "product_name": "Cream of Mushroom Soup",
+      "variant": null,
+      "size_amount": 298,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": 10.5,
+      "estimated_remaining_unit": "oz",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.95,
+      "volume_confidence": 0.85,
+      "images_evidence": [
+        {
+          "imageIndex": 5,
+          "bbox": [
+            664,
+            558,
+            716,
+            676
+          ],
+          "ocrText": "Campbell's\nCream of\nMUSHROOM\nSOUP"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Campbell's Old Fashioned Tomato Rice Soup 10.75 oz",
+      "brand": "Campbell's",
+      "product_name": "Old Fashioned Tomato Rice Soup",
+      "variant": null,
+      "size_amount": 305,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": 10.75,
+      "estimated_remaining_unit": "oz",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.95,
+      "volume_confidence": 0.85,
+      "images_evidence": [
+        {
+          "imageIndex": 5,
+          "bbox": [
+            312,
+            324,
+            366,
+            445
+          ],
+          "ocrText": "Campbell's\nOLD FASHIONED\nTOMATO RICE"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Campbell's Tomato Noodle Soup 10.5 oz",
+      "brand": "Campbell's",
+      "product_name": "Tomato Noodle Soup",
+      "variant": null,
+      "size_amount": 298,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": 10.5,
+      "estimated_remaining_unit": "oz",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.95,
+      "volume_confidence": 0.85,
+      "images_evidence": [
+        {
+          "imageIndex": 4,
+          "bbox": [
+            432,
+            373,
+            493,
+            487
+          ],
+          "ocrText": "Campbell's\nCLASSICS\nTOMATO\nNOODLE"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Hunt's Petite Diced Tomatoes 14.5 oz",
+      "brand": "Hunt's",
+      "product_name": "Petite Diced Tomatoes",
+      "variant": null,
+      "size_amount": 411,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": 14.5,
+      "estimated_remaining_unit": "oz",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.95,
+      "volume_confidence": 0.85,
+      "images_evidence": [
+        {
+          "imageIndex": 5,
+          "bbox": [
+            242,
+            250,
+            300,
+            344
+          ],
+          "ocrText": "Hunt's\nPetite\nDiced\nTomatoes"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Progresso French Onion Soup 19 oz",
+      "brand": "Progresso",
+      "product_name": "French Onion Soup",
+      "variant": null,
+      "size_amount": 539,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": 19,
+      "estimated_remaining_unit": "oz",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.95,
+      "volume_confidence": 0.85,
+      "images_evidence": [
+        {
+          "imageIndex": 2,
+          "bbox": [
+            477,
+            479,
+            538,
+            601
+          ],
+          "ocrText": "PROGRESSQ\nDISTINCTIVE\nFrench Onion"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Progresso Traditional Roasted Chicken Rc 19 oz",
+      "brand": "Progresso",
+      "product_name": "Traditional Roasted Chicken Rc",
+      "variant": null,
+      "size_amount": 539,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": 19,
+      "estimated_remaining_unit": "oz",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.95,
+      "volume_confidence": 0.85,
+      "images_evidence": [
+        {
+          "imageIndex": 5,
+          "bbox": [
+            505,
+            530,
+            559,
+            647
+          ],
+          "ocrText": "PROGRESSQ\nTRADITIONAL\nRoasted Chicken Rot."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Swanson Beef Broth 32 oz",
+      "brand": "Swanson",
+      "product_name": "Beef Broth",
+      "variant": null,
+      "size_amount": 907,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": 32,
+      "estimated_remaining_unit": "oz",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.95,
+      "volume_confidence": 0.85,
+      "images_evidence": [
+        {
+          "imageIndex": 3,
+          "bbox": [
+            668,
+            671,
+            721,
+            777
+          ],
+          "ocrText": "Swanson\nBeef\nBroth"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Wolf Brand Chili No Beans 15 oz",
+      "brand": "Wolf Brand",
+      "product_name": "Chili",
+      "variant": "No Beans",
+      "size_amount": 425,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": 15,
+      "estimated_remaining_unit": "oz",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.95,
+      "volume_confidence": 0.85,
+      "images_evidence": [
+        {
+          "imageIndex": 5,
+          "bbox": [
+            459,
+            486,
+            506,
+            584
+          ],
+          "ocrText": "WOLF\nBRAND\nCHILI\nNO BEANS"
+        }
+      ],
+      "notes": null
+    }
+  ],
+  "warnings": []
+}

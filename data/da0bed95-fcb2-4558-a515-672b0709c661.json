@@ -1,0 +1,1176 @@
+{
+  "session_id": "da0bed95-fcb2-4558-a515-672b0709c661",
+  "captured_at": "2025-10-29T15:41:46.912Z",
+  "low_threshold_percent": 10,
+  "items": [
+    {
+      "product_key": "Ceres \"Juice\" 1L",
+      "brand": "Ceres",
+      "product_name": "\"Juice\"",
+      "variant": null,
+      "size_amount": 1,
+      "size_unit": "L",
+      "package_count": 2,
+      "barcode": null,
+      "category": "beverage",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            101,
+            107,
+            145,
+            130
+          ],
+          "ocrText": "CERES\nFRUIT\nJUICE"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Minute Maid \"Juice\" 1.55L",
+      "brand": "Minute Maid",
+      "product_name": "\"Juice\"",
+      "variant": null,
+      "size_amount": 1.55,
+      "size_unit": "L",
+      "package_count": 1,
+      "barcode": null,
+      "category": "beverage",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            146,
+            106,
+            208,
+            128
+          ],
+          "ocrText": "Minute Maid\nORANGE JUICE"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Ocean Spray \"Cranberry Juice Drink\" 1.89L",
+      "brand": "Ocean Spray",
+      "product_name": "\"Cranberry Juice Drink\"",
+      "variant": null,
+      "size_amount": 1.89,
+      "size_unit": "L",
+      "package_count": 1,
+      "barcode": null,
+      "category": "beverage",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            507,
+            108,
+            575,
+            130
+          ],
+          "ocrText": "Ocean Spray\nCRANBERRY\nJUICE DRINK"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Snapple \"Juice Drink\" 32 fl oz",
+      "brand": "Snapple",
+      "product_name": "\"Juice Drink\"",
+      "variant": null,
+      "size_amount": 946,
+      "size_unit": "mL",
+      "package_count": 2,
+      "barcode": null,
+      "category": "beverage",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            575,
+            107,
+            638,
+            129
+          ],
+          "ocrText": "Snapple\nFRUIT DRINK\n32 FL OZ (1 QT)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "SunnyD \"Juice Drink\" 16 fl oz",
+      "brand": "SunnyD",
+      "product_name": "\"Juice Drink\"",
+      "variant": null,
+      "size_amount": 473,
+      "size_unit": "mL",
+      "package_count": 3,
+      "barcode": null,
+      "category": "beverage",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            638,
+            106,
+            687,
+            129
+          ],
+          "ocrText": "SUNNYD\nORANGE\nDRINK\n16 FL OZ"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Tropicana \"Juice\" 1.55L",
+      "brand": "Tropicana",
+      "product_name": "\"Juice\"",
+      "variant": null,
+      "size_amount": 1.55,
+      "size_unit": "L",
+      "package_count": 1,
+      "barcode": null,
+      "category": "beverage",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            506,
+            142,
+            570,
+            163
+          ],
+          "ocrText": "Tropicana\nPURE PREMIUM\nORANGE JUICE"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "V8 \"Vegetable Juice\" 46 fl oz",
+      "brand": "V8",
+      "product_name": "\"Vegetable Juice\"",
+      "variant": null,
+      "size_amount": 1361,
+      "size_unit": "mL",
+      "package_count": 1,
+      "barcode": null,
+      "category": "beverage",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            104,
+            138,
+            151,
+            164
+          ],
+          "ocrText": "V8\n100% VEGETABLE\nJUICE\n46 FL OZ (1.44 QT)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "V8 \"Vegetable Juice\" 46 fl oz",
+      "brand": "V8",
+      "product_name": "\"Vegetable Juice\"",
+      "variant": null,
+      "size_amount": 1361,
+      "size_unit": "mL",
+      "package_count": 1,
+      "barcode": null,
+      "category": "beverage",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            153,
+            138,
+            209,
+            163
+          ],
+          "ocrText": "V8\n100% VEGETABLE\nJUICE\n46 FL OZ (1.44 QT)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Various Cereal 12.2 oz",
+      "brand": null,
+      "product_name": "Cereal",
+      "variant": null,
+      "size_amount": 346,
+      "size_unit": "g",
+      "package_count": 5,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.5,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            246,
+            249,
+            323,
+            325
+          ],
+          "ocrText": "Honey Nut\nCheerios\nWHOLE GRAIN\n12.2 OZ (346g)"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            249,
+            166,
+            304,
+            246
+          ],
+          "ocrText": "Cheerios\nWHOLE GRAIN\n12.2 OZ (346g)"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            511,
+            166,
+            567,
+            250
+          ],
+          "ocrText": "Nature Valley\nGRANOLA\nBUTTER PECAN\nCRUNCH"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            571,
+            166,
+            627,
+            245
+          ],
+          "ocrText": "Nature Valley\nGRANOLA\nCINNAMON\nCRUNCH"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            630,
+            166,
+            684,
+            246
+          ],
+          "ocrText": "Nature Valley\nGRANOLA\nHONEY\nCRUNCH"
+        }
+      ],
+      "notes": "Multiple types of cereal visible. Some labels are obscured."
+    },
+    {
+      "product_key": "Various Pasta 1 lb",
+      "brand": null,
+      "product_name": "Pasta",
+      "variant": null,
+      "size_amount": 454,
+      "size_unit": "g",
+      "package_count": 4,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.6,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            242,
+            329,
+            286,
+            409
+          ],
+          "ocrText": "PASTA"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            286,
+            331,
+            328,
+            409
+          ],
+          "ocrText": "PASTA"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            332,
+            331,
+            369,
+            407
+          ],
+          "ocrText": "PASTA"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            371,
+            330,
+            412,
+            408
+          ],
+          "ocrText": "PASTA"
+        }
+      ],
+      "notes": "Unclear brand/type of pasta. Boxes indicate 1 lb weight."
+    },
+    {
+      "product_key": "Various Soup 10.5 oz",
+      "brand": null,
+      "product_name": "Soup",
+      "variant": null,
+      "size_amount": 298,
+      "size_unit": "g",
+      "package_count": 3,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.6,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            425,
+            329,
+            486,
+            408
+          ],
+          "ocrText": "SOUP"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            489,
+            329,
+            547,
+            409
+          ],
+          "ocrText": "SOUP"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            548,
+            329,
+            606,
+            409
+          ],
+          "ocrText": "SOUP"
+        }
+      ],
+      "notes": "Unclear brand/type of soup. Labels appear to say \"10.5 OZ\"."
+    },
+    {
+      "product_key": "Various Snacks 10 oz",
+      "brand": null,
+      "product_name": "Snacks",
+      "variant": null,
+      "size_amount": 283,
+      "size_unit": "g",
+      "package_count": 2,
+      "barcode": null,
+      "category": "snack",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.5,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            510,
+            254,
+            566,
+            330
+          ],
+          "ocrText": "SPROUTED\nGRAINS\nQUINOA\n10 OZ (283g)"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            570,
+            255,
+            626,
+            332
+          ],
+          "ocrText": "SPROUTED\nGRAINS\nMULTIGRAIN\n10 OZ (283g)"
+        }
+      ],
+      "notes": "Two bags of snacks visible. Text suggests \"Sprouted Grains\" with different flavors."
+    },
+    {
+      "product_key": "Kellogg's \"Cereal\" 15.5 oz",
+      "brand": "Kellogg's",
+      "product_name": "\"Cereal\"",
+      "variant": null,
+      "size_amount": 439,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            684,
+            248,
+            737,
+            331
+          ],
+          "ocrText": "Kellogg's\nFROSTED\nFLAKES\n15.5 OZ (439g)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "General Mills \"Cereal\" 12 oz",
+      "brand": "General Mills",
+      "product_name": "\"Cereal\"",
+      "variant": null,
+      "size_amount": 340,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            742,
+            249,
+            801,
+            331
+          ],
+          "ocrText": "Cheerios\n12 OZ (340g)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Quaker \"Oats\" 42 oz",
+      "brand": "Quaker",
+      "product_name": "\"Oats\"",
+      "variant": null,
+      "size_amount": 1191,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "baking",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            701,
+            165,
+            811,
+            247
+          ],
+          "ocrText": "QUAKER\nOLD FASHIONED\nOATS\n42 OZ (2 LB 10 OZ) 1191g"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Del Monte \"Canned Vegetables\" 15 oz",
+      "brand": "Del Monte",
+      "product_name": "\"Canned Vegetables\"",
+      "variant": null,
+      "size_amount": 425,
+      "size_unit": "g",
+      "package_count": 4,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            247,
+            411,
+            290,
+            472
+          ],
+          "ocrText": "Del Monte\nCORN"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            290,
+            412,
+            332,
+            473
+          ],
+          "ocrText": "Del Monte\nPEAS"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            333,
+            410,
+            374,
+            472
+          ],
+          "ocrText": "Del Monte\nCARROTS"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            376,
+            412,
+            417,
+            473
+          ],
+          "ocrText": "Del Monte\nSTRINGLESS\nGREEN BEANS"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Campbell's \"Condensed Soup\" 10.5 oz",
+      "brand": "Campbell's",
+      "product_name": "\"Condensed Soup\"",
+      "variant": null,
+      "size_amount": 298,
+      "size_unit": "g",
+      "package_count": 5,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            507,
+            412,
+            571,
+            471
+          ],
+          "ocrText": "Campbells\nCONDENSED\nTOMATO SOUP\n10.5 OZ"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            573,
+            411,
+            636,
+            472
+          ],
+          "ocrText": "Campbells\nCONDENSED\nCHICKEN NOODLE SOUP\n10.5 OZ"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            637,
+            410,
+            700,
+            471
+          ],
+          "ocrText": "Campbells\nCONDENSED\nCREAM OF\nMUSHROOM SOUP\n10.5 OZ"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            702,
+            410,
+            763,
+            471
+          ],
+          "ocrText": "Campbells\nCONDENSED\nCREAM OF\nCHICKEN SOUP\n10.5 OZ"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            764,
+            409,
+            825,
+            470
+          ],
+          "ocrText": "Campbells\nCONDENSED\nBROCCOLI CHEDDAR SOUP\n10.5 OZ"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Knorr \"Rice Sides\" 5.5 oz",
+      "brand": "Knorr",
+      "product_name": "\"Rice Sides\"",
+      "variant": null,
+      "size_amount": 156,
+      "size_unit": "g",
+      "package_count": 3,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            700,
+            474,
+            744,
+            547
+          ],
+          "ocrText": "Knorr\nRICE SIDES\n"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            746,
+            474,
+            787,
+            547
+          ],
+          "ocrText": "Knorr\nRICE SIDES\n"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            791,
+            476,
+            831,
+            548
+          ],
+          "ocrText": "Knorr\nRICE SIDES\n"
+        }
+      ],
+      "notes": "Variety of Knorr Rice Sides. Package weight appears to be 5.5 oz (156g)."
+    },
+    {
+      "product_key": "Various Pasta 1 lb",
+      "brand": null,
+      "product_name": "Pasta",
+      "variant": null,
+      "size_amount": 454,
+      "size_unit": "g",
+      "package_count": 3,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.6,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            246,
+            475,
+            287,
+            547
+          ],
+          "ocrText": "PASTA"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            287,
+            475,
+            326,
+            545
+          ],
+          "ocrText": "PASTA"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            327,
+            475,
+            365,
+            544
+          ],
+          "ocrText": "PASTA"
+        }
+      ],
+      "notes": "Unclear brand/type of pasta. Boxes indicate 1 lb weight."
+    },
+    {
+      "product_key": "Various Canned Goods 15 oz",
+      "brand": null,
+      "product_name": "Canned Goods",
+      "variant": null,
+      "size_amount": 425,
+      "size_unit": "g",
+      "package_count": 2,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.5,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            510,
+            474,
+            549,
+            543
+          ],
+          "ocrText": "BEANS"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            550,
+            473,
+            590,
+            544
+          ],
+          "ocrText": "PEACHES"
+        }
+      ],
+      "notes": "Unspecified brands and types of canned goods."
+    },
+    {
+      "product_key": "Various Canned Goods 15 oz",
+      "brand": null,
+      "product_name": "Canned Goods",
+      "variant": null,
+      "size_amount": 425,
+      "size_unit": "g",
+      "package_count": 2,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.5,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            644,
+            474,
+            682,
+            545
+          ],
+          "ocrText": "TOMATOES"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            685,
+            475,
+            723,
+            545
+          ],
+          "ocrText": "TOMATOES"
+        }
+      ],
+      "notes": "Unspecified brands and types of canned goods."
+    },
+    {
+      "product_key": "Various Canned Goods 15 oz",
+      "brand": null,
+      "product_name": "Canned Goods",
+      "variant": null,
+      "size_amount": 425,
+      "size_unit": "g",
+      "package_count": 2,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.5,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            766,
+            475,
+            804,
+            544
+          ],
+          "ocrText": "BROCCOLI"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            806,
+            475,
+            844,
+            545
+          ],
+          "ocrText": "PEAS"
+        }
+      ],
+      "notes": "Unspecified brands and types of canned goods."
+    },
+    {
+      "product_key": "Various Canned Goods 15 oz",
+      "brand": null,
+      "product_name": "Canned Goods",
+      "variant": null,
+      "size_amount": 425,
+      "size_unit": "g",
+      "package_count": 2,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.5,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            333,
+            605,
+            370,
+            673
+          ],
+          "ocrText": "TOMATOES"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            371,
+            606,
+            409,
+            674
+          ],
+          "ocrText": "TOMATOES"
+        }
+      ],
+      "notes": "Unspecified brands and types of canned goods."
+    },
+    {
+      "product_key": "Various Canned Goods 15 oz",
+      "brand": null,
+      "product_name": "Canned Goods",
+      "variant": null,
+      "size_amount": 425,
+      "size_unit": "g",
+      "package_count": 2,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.5,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            510,
+            606,
+            548,
+            672
+          ],
+          "ocrText": "CORN"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            550,
+            605,
+            588,
+            673
+          ],
+          "ocrText": "PEAS"
+        }
+      ],
+      "notes": "Unspecified brands and types of canned goods."
+    },
+    {
+      "product_key": "Various Canned Goods 15 oz",
+      "brand": null,
+      "product_name": "Canned Goods",
+      "variant": null,
+      "size_amount": 425,
+      "size_unit": "g",
+      "package_count": 2,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.5,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            644,
+            605,
+            682,
+            673
+          ],
+          "ocrText": "CORN"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            685,
+            606,
+            723,
+            673
+          ],
+          "ocrText": "PEAS"
+        }
+      ],
+      "notes": "Unspecified brands and types of canned goods."
+    },
+    {
+      "product_key": "Various Canned Goods 15 oz",
+      "brand": null,
+      "product_name": "Canned Goods",
+      "variant": null,
+      "size_amount": 425,
+      "size_unit": "g",
+      "package_count": 2,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.5,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            766,
+            605,
+            804,
+            673
+          ],
+          "ocrText": "BEANS"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            806,
+            606,
+            844,
+            673
+          ],
+          "ocrText": "PEACHES"
+        }
+      ],
+      "notes": "Unspecified brands and types of canned goods."
+    },
+    {
+      "product_key": "Post \"Cereal\" 11.7 oz",
+      "brand": "Post",
+      "product_name": "\"Cereal\"",
+      "variant": null,
+      "size_amount": 332,
+      "size_unit": "g",
+      "package_count": 2,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            808,
+            164,
+            852,
+            246
+          ],
+          "ocrText": "Post\nHONEY BUNCH\nOATMEAL\n11.7 OZ (332g)"
+        },
+        {
+          "imageIndex": 0,
+          "bbox": [
+            853,
+            165,
+            896,
+            247
+          ],
+          "ocrText": "Post\nRAISIN BRAN\nCRUNCH\n11.7 OZ (332g)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Post \"Cereal\" 11.7 oz",
+      "brand": "Post",
+      "product_name": "\"Cereal\"",
+      "variant": null,
+      "size_amount": 332,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            727,
+            332,
+            765,
+            409
+          ],
+          "ocrText": "Post\nHoney Bunches\nOatmeal\n11.7 OZ (332g)"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Post \"Cereal\" 10.7 oz",
+      "brand": "Post",
+      "product_name": "\"Cereal\"",
+      "variant": null,
+      "size_amount": 303,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            768,
+            331,
+            806,
+            408
+          ],
+          "ocrText": "Post\nRAISIN BRAN\nCRUNCH\n10.7 OZ (303g)"
+        }
+      ],
+      "notes": null
+    }
+  ],
+  "warnings": [
+    "Item 9: Category 'Breakfast' is not supported; using 'other'.",
+    "Item 13: Category 'Breakfast' is not supported; using 'other'.",
+    "Item 14: Category 'Breakfast' is not supported; using 'other'.",
+    "Item 18: Category 'Side Dishes' is not supported; using 'other'.",
+    "Item 27: Category 'Breakfast' is not supported; using 'other'.",
+    "Item 28: Category 'Breakfast' is not supported; using 'other'.",
+    "Item 29: Category 'Breakfast' is not supported; using 'other'."
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "session_id": "871056b2-cc38-4abe-8665-0bfc6e7b11d0",
+  "captured_at": "2025-10-29T05:37:29.742Z",
+  "low_threshold_percent": 0.25,
+  "items": [
+    {
+      "product_key": "Bottled Water 500 mL x4",
+      "brand": null,
+      "product_name": "Bottled Water",
+      "variant": null,
+      "size_amount": 500,
+      "size_unit": "mL",
+      "package_count": 4,
+      "barcode": null,
+      "category": "beverage",
+      "estimated_remaining_amount": 500,
+      "estimated_remaining_unit": "mL",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.95,
+      "identity_confidence": 0.6,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            216,
+            42,
+            78,
+            64
+          ],
+          "ocrText": ""
+        }
+      ],
+      "notes": "At least 4 bottles are visible; more may be present behind them."
+    },
+    {
+      "product_key": "Boxed Goods null null x8",
+      "brand": null,
+      "product_name": "Boxed Goods",
+      "variant": "Blue box",
+      "size_amount": null,
+      "size_unit": null,
+      "package_count": 8,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.1,
+      "volume_confidence": 0,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            90,
+            156,
+            88,
+            60
+          ],
+          "ocrText": ""
+        }
+      ],
+      "notes": "Multiple unidentified blue boxes, possibly pasta, grains, or crackers. Count is an estimate."
+    },
+    {
+      "product_key": "Canned Soup 305 g x3",
+      "brand": null,
+      "product_name": "Canned Soup",
+      "variant": "Yellow label",
+      "size_amount": 305,
+      "size_unit": "g",
+      "package_count": 3,
+      "barcode": null,
+      "category": "canned",
+      "estimated_remaining_amount": 305,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.4,
+      "volume_confidence": 0.5,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            28,
+            254,
+            76,
+            38
+          ],
+          "ocrText": ""
+        }
+      ],
+      "notes": "Identity as soup is a guess based on can shape and common pantry items. Assumed to be standard 10.75oz size and unopened."
+    },
+    {
+      "product_key": "General Mills Cheerios 510 g",
+      "brand": "General Mills",
+      "product_name": "Cheerios",
+      "variant": null,
+      "size_amount": 510,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": "g",
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.6,
+      "volume_confidence": 0,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            182,
+            209,
+            50,
+            83
+          ],
+          "ocrText": ""
+        }
+      ],
+      "notes": "Brand and product are an educated guess based on iconic yellow box color and font style. Size estimated as 18oz."
+    },
+    {
+      "product_key": "Lemon Lime Soda 2 L x2",
+      "brand": null,
+      "product_name": "Lemon Lime Soda",
+      "variant": null,
+      "size_amount": 2,
+      "size_unit": "L",
+      "package_count": 2,
+      "barcode": null,
+      "category": "beverage",
+      "estimated_remaining_amount": 2,
+      "estimated_remaining_unit": "L",
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.95,
+      "identity_confidence": 0.5,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            98,
+            31,
+            64,
+            96
+          ],
+          "ocrText": ""
+        }
+      ],
+      "notes": "Brand is unconfirmed, identified by generic green bottle packaging common for this type of soda."
+    },
+    {
+      "product_key": "O-Shaped Cereal null g",
+      "brand": null,
+      "product_name": "O-Shaped Cereal",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.75,
+      "present_confidence": 0.98,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.85,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            15,
+            152,
+            72,
+            106
+          ],
+          "ocrText": ""
+        }
+      ],
+      "notes": "Cereal in a clear dispenser. Original packaging and size unknown. Remaining percentage is a visual estimate."
+    }
+  ],
+  "warnings": [
+    "Low image resolution and blurriness significantly impacted OCR and product identification, leading to lower confidence scores and generic item entries.",
+    "Many items are obscured or have unreadable labels, preventing them from being inventoried.",
+    "Package counts for some items are estimates of what is visible and may not reflect the total quantity.",
+    "Item 1: Category 'Beverages' normalized to 'beverage'.",
+    "Item 2: Category 'Dry Goods' normalized to 'pantry'.",
+    "Item 3: Category 'Canned Goods' normalized to 'canned'.",
+    "Item 4: Category 'Cereals' is not supported; using 'other'.",
+    "Item 5: Category 'Beverages' normalized to 'beverage'.",
+    "Item 6: Category 'Cereals' is not supported; using 'other'.",
+    "Gemini succeeded after retrying models. Previous attempts: gemini-1.5-flash-latest: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent: [404 Not Found] models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.; gemini-1.5-flash-001: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-001:generateContent: [404 Not Found] models/gemini-1.5-flash-001 is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.; gemini-pro-vision: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-pro-vision:generateContent: [404 Not Found] models/gemini-pro-vision is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.."
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "session_id": "329f4bde-10f3-4609-81bc-eb377d604ce2",
+  "captured_at": "2025-10-30T21:52:13.919Z",
+  "low_threshold_percent": 25,
+  "items": [
+    {
+      "product_key": "Kirkland Signature Pistachios 32 oz",
+      "brand": "Kirkland Signature",
+      "product_name": "Pistachios",
+      "variant": null,
+      "size_amount": 907,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": "096619732017",
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.7,
+      "present_confidence": 1,
+      "identity_confidence": 1,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            154,
+            154,
+            217,
+            214
+          ],
+          "ocrText": "Kirkland"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Acacia Spring Flings Rice 75 oz",
+      "brand": "Acacia",
+      "product_name": "Rice",
+      "variant": "Spring Flings",
+      "size_amount": 2126,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 1,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 8,
+          "bbox": [
+            434,
+            182,
+            548,
+            274
+          ],
+          "ocrText": "Acacia\nSpring Flings"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Contigo Coffee 1 count",
+      "brand": "Contigo",
+      "product_name": "Coffee",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "beverage",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 1,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.8,
+      "volume_confidence": 0.7,
+      "images_evidence": [
+        {
+          "imageIndex": 2,
+          "bbox": [
+            375,
+            277,
+            454,
+            344
+          ],
+          "ocrText": "contigo"
+        }
+      ],
+      "notes": "This is a travel mug, not coffee."
+    },
+    {
+      "product_key": "Generic Almonds 1 count",
+      "brand": null,
+      "product_name": "Almonds",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.95,
+      "present_confidence": 1,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 4,
+          "bbox": [
+            780,
+            107,
+            862,
+            456
+          ],
+          "ocrText": "Almonds"
+        }
+      ],
+      "notes": "Stored in a clear container."
+    },
+    {
+      "product_key": "Generic Chickpeas 1 count",
+      "brand": null,
+      "product_name": "Chickpeas",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.8,
+      "present_confidence": 1,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 4,
+          "bbox": [
+            868,
+            875,
+            964,
+            962
+          ],
+          "ocrText": "Chickpeas"
+        }
+      ],
+      "notes": "Stored in a clear container."
+    },
+    {
+      "product_key": "Generic Lentils 1 count",
+      "brand": null,
+      "product_name": "Lentils",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.6,
+      "present_confidence": 1,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 5,
+          "bbox": [
+            396,
+            190,
+            485,
+            410
+          ],
+          "ocrText": "Lentils"
+        }
+      ],
+      "notes": "Stored in a clear container with red lid."
+    },
+    {
+      "product_key": "Generic Pasta 1 count",
+      "brand": null,
+      "product_name": "Pasta",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.5,
+      "present_confidence": 1,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 7,
+          "bbox": [
+            508,
+            455,
+            600,
+            662
+          ],
+          "ocrText": "Pasta"
+        }
+      ],
+      "notes": "Stored in a clear container with orange lid."
+    },
+    {
+      "product_key": "Generic Peas 1 count",
+      "brand": null,
+      "product_name": "Peas",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.7,
+      "present_confidence": 1,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 9,
+          "bbox": [
+            600,
+            571,
+            732,
+            738
+          ],
+          "ocrText": "Peas"
+        }
+      ],
+      "notes": "Stored in a clear container with floral pattern."
+    },
+    {
+      "product_key": "Generic Sugar 1 count",
+      "brand": null,
+      "product_name": "Sugar",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "baking",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.9,
+      "present_confidence": 1,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 3,
+          "bbox": [
+            498,
+            513,
+            589,
+            652
+          ],
+          "ocrText": "Sugar"
+        }
+      ],
+      "notes": "Stored in a clear container with a white lid."
+    },
+    {
+      "product_key": "Generic White Pearls 1 count",
+      "brand": null,
+      "product_name": "White Pearls",
+      "variant": null,
+      "size_amount": null,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": 0.8,
+      "present_confidence": 1,
+      "identity_confidence": 0.6,
+      "volume_confidence": 0.7,
+      "images_evidence": [
+        {
+          "imageIndex": 5,
+          "bbox": [
+            416,
+            418,
+            486,
+            478
+          ],
+          "ocrText": "White Pearls"
+        }
+      ],
+      "notes": "Appears to be decorative pearls or small candies."
+    }
+  ],
+  "warnings": [
+    "Item 1: Category 'Nuts' is not supported; using 'other'.",
+    "Item 4: Category 'Nuts' is not supported; using 'other'.",
+    "Item 5: Category 'Legumes' is not supported; using 'other'.",
+    "Item 6: Category 'Legumes' is not supported; using 'other'.",
+    "Item 8: Category 'Vegetables' is not supported; using 'other'."
+  ]
+}

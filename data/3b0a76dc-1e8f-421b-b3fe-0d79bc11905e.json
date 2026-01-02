@@ -1,0 +1,750 @@
+{
+  "session_id": "3b0a76dc-1e8f-421b-b3fe-0d79bc11905e",
+  "captured_at": "2025-10-29T05:54:08.666Z",
+  "low_threshold_percent": 10,
+  "items": [
+    {
+      "product_key": "General Mills Cheerios 300 g",
+      "brand": "General Mills",
+      "product_name": "Cheerios",
+      "variant": null,
+      "size_amount": 300,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            811,
+            739,
+            854,
+            869
+          ],
+          "ocrText": "General Mills\nCheerios"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "General Mills Cheerios 300 g x2",
+      "brand": "General Mills",
+      "product_name": "Cheerios",
+      "variant": null,
+      "size_amount": 300,
+      "size_unit": "g",
+      "package_count": 2,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            797,
+            617,
+            840,
+            689
+          ],
+          "ocrText": "Cheerios"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Kellogg's Corn Flakes 375 g",
+      "brand": "Kellogg's",
+      "product_name": "Corn Flakes",
+      "variant": null,
+      "size_amount": 375,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "pantry",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            886,
+            742,
+            926,
+            856
+          ],
+          "ocrText": "Kellogg's\nCorn\nFlakes"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Old El Paso Stand 'n Stuff Taco Shells 12 count",
+      "brand": "Old El Paso",
+      "product_name": "Stand 'n Stuff Taco Shells",
+      "variant": null,
+      "size_amount": 12,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            583,
+            615,
+            630,
+            710
+          ],
+          "ocrText": "Old El Paso\nSTAND N STUFF\nTACO SHELLS\n12 SHELLS"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Old El Paso Taco Shells 12 count",
+      "brand": "Old El Paso",
+      "product_name": "Taco Shells",
+      "variant": null,
+      "size_amount": 12,
+      "size_unit": "count",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            615,
+            617,
+            654,
+            699
+          ],
+          "ocrText": "OLD EL PASO\n12"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Quaker Oats 18 oz",
+      "brand": "Quaker",
+      "product_name": "Oats",
+      "variant": null,
+      "size_amount": 510,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            252,
+            438,
+            294,
+            513
+          ],
+          "ocrText": "Quaker\nOats\n18 oz."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Ragu Chunky Pasta Sauce 24 oz",
+      "brand": "Ragu",
+      "product_name": "Chunky Pasta Sauce",
+      "variant": null,
+      "size_amount": 680,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            202,
+            402,
+            242,
+            498
+          ],
+          "ocrText": "Ragu\nCHUNKY"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Ragu Old World Style Pasta Sauce 24 oz",
+      "brand": "Ragu",
+      "product_name": "Old World Style Pasta Sauce",
+      "variant": null,
+      "size_amount": 680,
+      "size_unit": "g",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            171,
+            399,
+            214,
+            487
+          ],
+          "ocrText": "Ragu\nOLD WORLD"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Swanson Broth 32 fl oz",
+      "brand": "Swanson",
+      "product_name": "Broth",
+      "variant": null,
+      "size_amount": 946,
+      "size_unit": "mL",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            423,
+            389,
+            454,
+            427
+          ],
+          "ocrText": "Swanson\n32 fl oz."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Swanson Broth 32 fl oz x2",
+      "brand": "Swanson",
+      "product_name": "Broth",
+      "variant": null,
+      "size_amount": 946,
+      "size_unit": "mL",
+      "package_count": 2,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            452,
+            389,
+            482,
+            429
+          ],
+          "ocrText": "Swanson\n32 fl oz."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Swanson Broth 32 fl oz x3",
+      "brand": "Swanson",
+      "product_name": "Broth",
+      "variant": null,
+      "size_amount": 946,
+      "size_unit": "mL",
+      "package_count": 3,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            481,
+            390,
+            511,
+            426
+          ],
+          "ocrText": "Swanson\n32 fl oz."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Swanson Broth 32 fl oz x4",
+      "brand": "Swanson",
+      "product_name": "Broth",
+      "variant": null,
+      "size_amount": 946,
+      "size_unit": "mL",
+      "package_count": 4,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            511,
+            389,
+            541,
+            427
+          ],
+          "ocrText": "Swanson\n32 fl oz."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Swanson Broth 32 fl oz x5",
+      "brand": "Swanson",
+      "product_name": "Broth",
+      "variant": null,
+      "size_amount": 946,
+      "size_unit": "mL",
+      "package_count": 5,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            542,
+            388,
+            570,
+            429
+          ],
+          "ocrText": "Swanson\n32 fl oz."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Swanson Broth 32 fl oz x6",
+      "brand": "Swanson",
+      "product_name": "Broth",
+      "variant": null,
+      "size_amount": 946,
+      "size_unit": "mL",
+      "package_count": 6,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            571,
+            388,
+            598,
+            428
+          ],
+          "ocrText": "Swanson\n32 fl oz."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Swanson Broth 32 fl oz x7",
+      "brand": "Swanson",
+      "product_name": "Broth",
+      "variant": null,
+      "size_amount": 946,
+      "size_unit": "mL",
+      "package_count": 7,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            602,
+            388,
+            629,
+            428
+          ],
+          "ocrText": "Swanson\n32 fl oz."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Swanson Broth 32 fl oz x8",
+      "brand": "Swanson",
+      "product_name": "Broth",
+      "variant": null,
+      "size_amount": 946,
+      "size_unit": "mL",
+      "package_count": 8,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            632,
+            387,
+            658,
+            429
+          ],
+          "ocrText": "Swanson\n32 fl oz."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Swanson Broth 32 fl oz x9",
+      "brand": "Swanson",
+      "product_name": "Broth",
+      "variant": null,
+      "size_amount": 946,
+      "size_unit": "mL",
+      "package_count": 9,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            658,
+            388,
+            685,
+            426
+          ],
+          "ocrText": "Swanson\n32 fl oz."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Swanson Broth 32 fl oz x10",
+      "brand": "Swanson",
+      "product_name": "Broth",
+      "variant": null,
+      "size_amount": 946,
+      "size_unit": "mL",
+      "package_count": 10,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            685,
+            388,
+            712,
+            427
+          ],
+          "ocrText": "Swanson\n32 fl oz."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Swanson Broth 32 fl oz x11",
+      "brand": "Swanson",
+      "product_name": "Broth",
+      "variant": null,
+      "size_amount": 946,
+      "size_unit": "mL",
+      "package_count": 11,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            711,
+            388,
+            739,
+            427
+          ],
+          "ocrText": "Swanson\n32 fl oz."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Swanson Broth 32 fl oz x12",
+      "brand": "Swanson",
+      "product_name": "Broth",
+      "variant": null,
+      "size_amount": 946,
+      "size_unit": "mL",
+      "package_count": 12,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.9,
+      "identity_confidence": 0.9,
+      "volume_confidence": 0.9,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            738,
+            387,
+            768,
+            428
+          ],
+          "ocrText": "Swanson\n32 fl oz."
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Unilever Knorr Chicken Broth 32 fl oz",
+      "brand": "Unilever",
+      "product_name": "Knorr Chicken Broth",
+      "variant": null,
+      "size_amount": 946,
+      "size_unit": "mL",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            319,
+            403,
+            346,
+            461
+          ],
+          "ocrText": "Knorr\nChicken\nBroth"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Unilever Knorr Chicken Broth 32 fl oz",
+      "brand": "Unilever",
+      "product_name": "Knorr Chicken Broth",
+      "variant": null,
+      "size_amount": 946,
+      "size_unit": "mL",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            347,
+            403,
+            372,
+            463
+          ],
+          "ocrText": "Knorr\nChicken\nBroth"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Unilever Knorr Chicken Broth 32 fl oz",
+      "brand": "Unilever",
+      "product_name": "Knorr Chicken Broth",
+      "variant": null,
+      "size_amount": 946,
+      "size_unit": "mL",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            372,
+            400,
+            404,
+            463
+          ],
+          "ocrText": "Knorr\nChicken\nBroth"
+        }
+      ],
+      "notes": null
+    },
+    {
+      "product_key": "Unilever Knorr Chicken Broth 32 fl oz",
+      "brand": "Unilever",
+      "product_name": "Knorr Chicken Broth",
+      "variant": null,
+      "size_amount": 946,
+      "size_unit": "mL",
+      "package_count": 1,
+      "barcode": null,
+      "category": "other",
+      "estimated_remaining_amount": null,
+      "estimated_remaining_unit": null,
+      "estimated_remaining_percent": null,
+      "present_confidence": 0.8,
+      "identity_confidence": 0.7,
+      "volume_confidence": 0.8,
+      "images_evidence": [
+        {
+          "imageIndex": 0,
+          "bbox": [
+            400,
+            402,
+            428,
+            462
+          ],
+          "ocrText": "Knorr\nChicken\nBroth"
+        }
+      ],
+      "notes": null
+    }
+  ],
+  "warnings": [
+    "Item 4: Category 'Mexican Food' is not supported; using 'other'.",
+    "Item 5: Category 'Mexican Food' is not supported; using 'other'.",
+    "Item 6: Category 'Oatmeal' is not supported; using 'other'.",
+    "Item 7: Category 'Pasta Sauce' is not supported; using 'other'.",
+    "Item 8: Category 'Pasta Sauce' is not supported; using 'other'.",
+    "Item 9: Category 'Broth' is not supported; using 'other'.",
+    "Item 10: Category 'Broth' is not supported; using 'other'.",
+    "Item 11: Category 'Broth' is not supported; using 'other'.",
+    "Item 12: Category 'Broth' is not supported; using 'other'.",
+    "Item 13: Category 'Broth' is not supported; using 'other'.",
+    "Item 14: Category 'Broth' is not supported; using 'other'.",
+    "Item 15: Category 'Broth' is not supported; using 'other'.",
+    "Item 16: Category 'Broth' is not supported; using 'other'.",
+    "Item 17: Category 'Broth' is not supported; using 'other'.",
+    "Item 18: Category 'Broth' is not supported; using 'other'.",
+    "Item 19: Category 'Broth' is not supported; using 'other'.",
+    "Item 20: Category 'Broth' is not supported; using 'other'.",
+    "Item 21: Category 'Broth' is not supported; using 'other'.",
+    "Item 22: Category 'Broth' is not supported; using 'other'.",
+    "Item 23: Category 'Broth' is not supported; using 'other'.",
+    "Item 24: Category 'Broth' is not supported; using 'other'."
+  ]
+}
